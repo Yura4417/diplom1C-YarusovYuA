@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee95f922-edb2-4c1c-a757-cddcf25601d6">
+  <producedTypes>
+    <objectType typeId="1f2275f5-f098-4a13-ae9f-9a553ab90c6e" valueTypeId="ec24ce3f-4d30-4f8f-82c6-737f4c5d2de2"/>
+    <managerType typeId="ca8c8618-f5d0-41aa-a415-a381c1e24e8d" valueTypeId="98660c22-402b-46d2-a25e-a909923a64c5"/>
+  </producedTypes>
+  <name>ВКМ_МассовоеСозданиеАктов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Массовое создание актов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ВКМ_МассовоеСозданиеАктов.Form.Форма</defaultForm>
+  <attributes uuid="c50370cc-0372-451b-8bf6-07cc9ef28159">
+    <name>Период</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="ede13e4e-ca63-4fa3-a5bf-e19e3cff634f">
+    <producedTypes>
+      <objectType typeId="18c200c9-fd2b-4e36-ad21-63598ab6f841" valueTypeId="2a0d0ae6-9060-4b50-b996-b51c154891a5"/>
+      <rowType typeId="72e52da5-9c51-4e5d-a050-b76af6bab8cd" valueTypeId="30695fdb-3aa8-42c7-88a1-aec4223d5d7a"/>
+    </producedTypes>
+    <name>ВКМ_Договоры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Договоры</value>
+    </synonym>
+    <attributes uuid="ae940276-a12e-4208-951b-8151006a7efe">
+      <name>ВКМ_Договор</name>
+      <synonym>
+        <key>ru</key>
+        <value>Договор</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ДоговорыКонтрагентов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="2cc91675-15e5-45ac-a076-c3cc7186f9cb">
+      <name>ВКМ_Контрагент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Контрагент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Контрагенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="0d3e4993-06d6-4175-bf1d-987d3d26bac9">
+      <name>ВКМ_Реализация</name>
+      <synonym>
+        <key>ru</key>
+        <value>Реализация</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.РеализацияТоваровУслуг</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="f18a5175-7e78-401f-b4ab-4e9ae3182589">
+      <name>ВКМ_Комментарий</name>
+      <synonym>
+        <key>ru</key>
+        <value>Комментарий</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>500</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="4e9b97c2-27e3-4eca-8147-caa803072ba0">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Массовое создание актов</value>
+    </synonym>
+  </forms>
+</mdclass:DataProcessor>

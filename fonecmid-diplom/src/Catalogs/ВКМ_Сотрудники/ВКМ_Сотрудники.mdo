@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b5df1ae-7627-4c5e-b098-5d39c4dcb0e4">
+  <producedTypes>
+    <objectType typeId="87ed50b9-a790-4ea7-b949-b89c6eb9ca7f" valueTypeId="3023ddc0-3eb8-45f0-9f0e-adce9d7644ef"/>
+    <refType typeId="64c068e7-0fee-483b-be46-37eca6853940" valueTypeId="393dcad4-5e74-47d1-b20b-8ed25e458222"/>
+    <selectionType typeId="4d59df3f-0ea7-4391-9252-bf48283e571c" valueTypeId="92e6c6cf-4619-4f3e-9a22-f7bd43569c4d"/>
+    <listType typeId="bd9596b2-39ec-401f-9fa0-07e343679710" valueTypeId="36a41fed-578a-4f82-817f-3aa379a67771"/>
+    <managerType typeId="6508a629-73b0-494b-9a86-7a6fa204a3a5" valueTypeId="4059993f-9c2c-4be3-b4fe-6c941784cb57"/>
+  </producedTypes>
+  <name>ВКМ_Сотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Сотрудник</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="7ccd6dd3-d79b-408e-a937-d56a7c92f06d">
+    <name>ВКМ_Должность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

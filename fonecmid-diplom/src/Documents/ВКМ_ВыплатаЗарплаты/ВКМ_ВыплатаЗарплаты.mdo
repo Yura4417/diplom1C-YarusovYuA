@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="97569638-5b41-4077-b324-50068a3dee53">
+  <producedTypes>
+    <objectType typeId="384f6cf4-8605-47a4-af18-2e7cbe0ea04b" valueTypeId="91d37c32-0317-45a7-874f-a092621c0727"/>
+    <refType typeId="16132bbc-7fd7-4e64-85cc-b219a367ad2b" valueTypeId="ea5bd980-9a71-4df9-9f03-750887ff158f"/>
+    <selectionType typeId="c3d6d2e1-0461-4f9b-ba7e-7984d21c5b99" valueTypeId="81aed681-2a0d-4349-9ff9-38e97f4676bb"/>
+    <listType typeId="de5542b0-888d-4fb7-bfb2-174e9abd2198" valueTypeId="8e7271eb-ff0b-4b1c-9ada-8b73a61d45c9"/>
+    <managerType typeId="ac03ac7b-d0e7-49a0-b5cb-7351cc048891" valueTypeId="438a8d54-5828-49f7-9629-b7dc36a2dab6"/>
+  </producedTypes>
+  <name>ВКМ_ВыплатаЗарплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выплата зарплаты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Выплата зарплаты</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Выплаты зарплаты</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВКМ_ВыплатаЗарплаты.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>AccumulationRegister.ВКМ_ВзаиморасчетыССотрудниками</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="11ea2c36-f1a2-4f90-8200-1ec9a8423df3">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="6d6f4c85-8f56-4349-ab37-6afd972672fb">
+    <name>ФормаДокумента</name>
+  </forms>
+  <tabularSections uuid="4912d442-3169-4203-a475-eb9ac938a8ec">
+    <producedTypes>
+      <objectType typeId="144c7c7a-02cc-4ea1-8dc0-345a10ab787b" valueTypeId="8afe9647-cbd1-4389-a53c-c1b168af5884"/>
+      <rowType typeId="bdec30db-9db7-431f-a27d-aa59cec77416" valueTypeId="efca6150-5830-4c5c-b9d7-168e458122b5"/>
+    </producedTypes>
+    <name>ВКМ_Выплаты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выплаты</value>
+    </synonym>
+    <attributes uuid="0977af40-ef11-43b0-a505-7573ff28aca3">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ВКМ_Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e436f41e-7a67-4395-b6fc-84414ed2d5f3">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

@@ -403,7 +403,7 @@
             </items>
             <items xsi:type="form:Button">
               <name>ПользователиВариантаУдалить</name>
-              <id>230</id>
+              <id>270</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
@@ -411,7 +411,7 @@
               </userVisible>
               <extendedTooltip>
                 <name>ПользователиВариантаУдалитьРасширеннаяПодсказка</name>
-                <id>231</id>
+                <id>271</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -419,7 +419,7 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>0</commandName>
+              <commandName>Form.Item.ПользователиВарианта.StandardCommand.Delete</commandName>
               <representation>Auto</representation>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>

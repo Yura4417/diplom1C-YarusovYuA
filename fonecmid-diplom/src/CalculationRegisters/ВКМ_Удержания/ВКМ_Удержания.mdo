@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e9fec3c-0f07-43b0-bbab-2737fb2784e5">
+  <producedTypes>
+    <selectionType typeId="9737b553-a464-4914-870c-055bb65b168b" valueTypeId="f9f3c1bc-3e6f-4e79-bd6e-3d9054ef9fe7"/>
+    <listType typeId="298733b0-8602-4a2e-9eda-5a97f0699977" valueTypeId="fc9d0610-84cc-4eb8-96f5-da85de119642"/>
+    <managerType typeId="e94a735f-5916-4548-aa73-923e5e90ca86" valueTypeId="826c7123-a27e-4b2a-868f-b655c3a77b38"/>
+    <recordSetType typeId="8e26e605-5be5-4240-b47b-f8f3dbabb882" valueTypeId="10dcbecd-d17f-4a5f-a6fd-95e593c8e01c"/>
+    <recordKeyType typeId="2a5411f0-d4c6-41c9-8d4d-2f829b542993" valueTypeId="91f4f13c-a88a-475c-bb25-9efa1ee9659e"/>
+    <recordType typeId="94912c54-2d90-44db-8bfe-9dbb5d54761c" valueTypeId="c5e37c9a-395d-4e60-abd5-7f7d018ba09e"/>
+    <recalcsType typeId="e1d06b08-5cfd-4665-9ad5-79a320983872" valueTypeId="fc612f34-8963-4e6b-b633-9b3e821ffb45"/>
+  </producedTypes>
+  <name>ВКМ_Удержания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удержания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_Удержания</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="42bd57f1-8566-4f54-b2c0-9b529eb37660">
+    <name>Результат</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="a75d63bc-5b10-47e6-ae89-745b761b614e">
+    <name>Сотрудник</name>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

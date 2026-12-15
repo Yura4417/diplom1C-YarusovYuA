@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe6d445b-44af-4fbc-a8eb-a809eb143ab2">
+  <producedTypes>
+    <selectionType typeId="420d07ee-9466-4925-9346-f9054c013af7" valueTypeId="3e33d92a-7c4e-477e-88b4-9607e39a7361"/>
+    <listType typeId="4c6b88e0-28a1-40fb-8b63-6f44e308ed2e" valueTypeId="5d74bbbc-81f4-48dd-886b-0540928819bd"/>
+    <managerType typeId="3ca6b2a3-3c61-449e-a14f-4d1079a2f91f" valueTypeId="fe313cb6-c34c-441b-b4fb-d4c1342f48d6"/>
+    <recordSetType typeId="37c0fd64-43da-42a0-910a-f4e4a0b5b190" valueTypeId="19941f6e-ca2c-41cc-a7b6-00a89af34d04"/>
+    <recordKeyType typeId="3c41d35f-a015-4fda-95d2-f769be1014e3" valueTypeId="46da2ddf-8eb3-47ac-9b0c-482fe7070973"/>
+    <recordType typeId="31346381-5281-4aa6-9455-5ed5bc676071" valueTypeId="6198afe0-54b1-4fca-8b6f-66e4173beb92"/>
+    <recalcsType typeId="82e71483-c7b2-4e8a-90c8-4a00d939dde9" valueTypeId="b10b7265-dc7f-42c3-91f0-aeddbb64ca52"/>
+  </producedTypes>
+  <name>ВКМ_ДополнительныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="3c17355a-94ef-4f90-81df-754b4b5d599e">
+    <name>Результат</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="3c777801-c993-450c-8d70-04a927976848">
+    <name>Сотрудник</name>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

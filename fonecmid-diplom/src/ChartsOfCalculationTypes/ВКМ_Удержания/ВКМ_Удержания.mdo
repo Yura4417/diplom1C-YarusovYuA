@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aef178cf-bbb0-46d1-a0bb-e4f1c0789991">
+  <producedTypes>
+    <objectType typeId="97ff7ec0-e72c-47dd-864a-c42a11006513" valueTypeId="85089604-323b-422c-85ae-a1b4eb859e46"/>
+    <refType typeId="aea8aab8-4892-47e8-868f-5d5857d0af78" valueTypeId="69dc8489-06e5-4f63-a5d4-3b7349e07823"/>
+    <selectionType typeId="be1a470a-1a02-45ec-9fa6-558401802ee7" valueTypeId="83c81d77-03d5-4fbd-98f9-ee037e6ba66a"/>
+    <listType typeId="4ada6f1d-68e3-446a-8b14-ee4f0e5fbc56" valueTypeId="79863fbe-cc71-4150-9aff-4878553cb53c"/>
+    <managerType typeId="07b0d714-f35a-4b7c-b70b-6e12d41bcae9" valueTypeId="08cbd7d0-b022-4e93-9b2a-676d9faa6a78"/>
+    <displacingCalculationTypesType typeId="d5aa5611-b66b-49f3-9802-ead35d6c0726" valueTypeId="f45e9326-4c0c-4872-ba48-b904d9e4f736"/>
+    <displacingCalculationTypesRowType typeId="2a42be05-0111-4645-aa62-458929847eee" valueTypeId="a4cd3dea-6f93-4a74-9fb2-d1336b3afa48"/>
+    <baseCalculationTypesType typeId="da744d1a-c0c6-4fcd-99a9-e811468df009" valueTypeId="5a580204-d6dd-40ea-b7da-f847e1e23355"/>
+    <baseCalculationTypesRowType typeId="074980ad-2bea-4b85-b47c-0fb08051b854" valueTypeId="9dd47c83-6e9b-4109-9d14-747a00e731bb"/>
+    <leadingCalculationTypesType typeId="2f64593d-064c-4fef-96b7-a7c8b8b0c67b" valueTypeId="45316425-5e4f-41b8-8b71-311c900bc85b"/>
+    <leadingCalculationTypesRowType typeId="ffdc16dd-7bf7-4504-8d7b-936b5d29a051" valueTypeId="54301562-35d4-4a06-bc7d-a51577fa7bdf"/>
+  </producedTypes>
+  <name>ВКМ_Удержания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удержания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Удержание</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Удержания</value>
+  </listPresentation>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <predefined>
+    <items id="2c88d142-dfd4-44cc-8baf-247b658d5fb5">
+      <name>ВКМ_НДФЛ</name>
+      <description>НДФЛ</description>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>
