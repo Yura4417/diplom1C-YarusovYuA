@@ -405,6 +405,10 @@
       <horizontalAlign>Left</horizontalAlign>
       <autoFill>true</autoFill>
     </autoCommandBar>
+    <handlers>
+      <event>OnChange</event>
+      <name>ВКМ_ОтпускаСотрудниковПриИзменении</name>
+    </handlers>
     <searchStringAddition>
       <name>ВКМ_ОтпускаСотрудниковСтрокаПоиска</name>
       <id>17</id>

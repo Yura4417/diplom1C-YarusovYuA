@@ -37,4 +37,7 @@
   <content>Report.ВКМ_РасчетыСотрудниками</content>
   <content>Report.ВКМ_РасходЗапланированныхОтпусков</content>
   <content>Report.ВКМ_ВыработкаСпециалистов</content>
+  <content>CommonModule.ВКМ_ОбслуживаниеКлиентаСервер</content>
+  <content>CommonModule.ВКМ_МассовоеСозданиеАктовСервер</content>
+  <content>CommonModule.ВКМ_Телеграм</content>
 </mdclass:Subsystem>
