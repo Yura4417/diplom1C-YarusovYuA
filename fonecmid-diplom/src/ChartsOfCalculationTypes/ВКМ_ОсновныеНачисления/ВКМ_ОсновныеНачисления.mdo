@@ -38,6 +38,7 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <actionPeriodUse>true</actionPeriodUse>
   <predefined>
     <items id="87bab051-d577-46d8-bb7d-345078618832">
       <name>ВКМ_Оклад</name>
