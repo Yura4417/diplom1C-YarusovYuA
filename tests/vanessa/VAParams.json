@@ -1,11 +1,12 @@
 {
-    "КаталогФич": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom\\tests\\features",
-    "КаталогПроекта": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom",
+    "КаталогФич": "C:\\Путь\\К\\Репозиторию\\tests\\features",
+    "КаталогПроекта": "C:\\Путь\\К\\Репозиторию",
     "ВыполнитьСценарии": true,
     "ДелатьОтчетВФорматеАллюр": false,
     "ЗавершитьРаботуСистемы": true,
     "ВыгружатьСтатусВыполненияСценариевВФайл": true,
-    "ПутьКФайлуДляВыгрузкиСтатусаВыполненияСценариев": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom\\tests\\vanessa\\status.log",
+    "ПутьКФайлуДляВыгрузкиСтатусаВыполненияСценариев": "C:\\Путь\\К\\Репозиторию\\tests\\vanessa\\status.log",
     "ЛогироватьЭТоВФайл": true,
-    "ПутьКЛогуVanessaWeb": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom\\tests\\vanessa\\vanessa.log"
+    "ИмяФайлаЛогВыполненияСценариев": "C:\\Путь\\К\\Репозиторию\\tests\\vanessa\\vanessa.log",
+    "ПутьКЛогуVanessaWeb": "C:\\Путь\\К\\Репозиторию\\tests\\vanessa\\vanessa.log"
 }

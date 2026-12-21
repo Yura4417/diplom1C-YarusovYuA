@@ -1,25 +1,53 @@
 ﻿# Запуск Vanessa Automation (single) для конфигурации fonecmid-diplom.
 # Файл сохранён в UTF-8 с BOM: корректно читается и PowerShell 5.1, и PowerShell 7.
+#
+# Ручная правка не требуется: пути к фичам и к каталогу проекта вычисляются от
+# расположения этого скрипта, файл VAParams.json формируется в рабочем каталоге.
+# Переопределять нужно только пути к платформе, обработке Vanessa и информационной базе.
 $ErrorActionPreference = "Stop"
 
 $v8     = "C:\Program Files (x86)\1cv8\8.3.27.2342\bin\1cv8.exe"
 $epf    = "C:\1C_Инструменты\vanessa-automation-single.epf"
-$base   = "C:\Users\Yura\Documents\fonemcid-db"
+$base   = "C:\Users\Yura\Documents\InfoBase2"
 $user   = "Администратор"
-$outDir = "C:\va"
+$outDir = Join-Path $env:TEMP "vanessa-fonecmid"
+
+# Каталог репозитория: tests\vanessa -> tests -> корень репозитория
+$repoRoot = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
+$features = Join-Path $repoRoot "tests\features"
 
 Write-Host "Проверка путей..."
 Write-Host "  PSVersion: $($PSVersionTable.PSVersion)"
 
-if (-not (Test-Path $v8))  { Write-Host "НЕ НАЙДЕНА платформа: $v8";  Read-Host "Enter"; exit 1 }
-if (-not (Test-Path $epf)) { Write-Host "НЕ НАЙДЕНА обработка: $epf"; Read-Host "Enter"; exit 1 }
-if (-not (Test-Path $base)){ Write-Host "НЕ НАЙДЕНА база: $base";     Read-Host "Enter"; exit 1 }
+if (-not (Test-Path $v8))       { Write-Host "НЕ НАЙДЕНА платформа: $v8";  exit 1 }
+if (-not (Test-Path $epf))      { Write-Host "НЕ НАЙДЕНА обработка: $epf"; exit 1 }
+if (-not (Test-Path $base))     { Write-Host "НЕ НАЙДЕНА база: $base";     exit 1 }
+if (-not (Test-Path $features)) { Write-Host "НЕ НАЙДЕН каталог фич: $features"; exit 1 }
 
 if (-not (Test-Path $outDir)) { New-Item -ItemType Directory -Path $outDir | Out-Null }
-$outFile = Join-Path $outDir "1c-out.txt"
-foreach ($f in @($outFile, (Join-Path $outDir "status.log"), (Join-Path $outDir "vanessa.log"))) {
+$outFile    = Join-Path $outDir "1c-out.txt"
+$logFile    = Join-Path $outDir "vanessa.log"
+$statusFile = Join-Path $outDir "status.log"
+$paramsFile = Join-Path $outDir "VAParams.json"
+foreach ($f in @($outFile, $logFile, $statusFile)) {
     if (Test-Path $f) { Remove-Item $f -Force }
 }
+
+# Параметры Vanessa собираются от фактического расположения репозитория,
+# поэтому править VAParams.json вручную не нужно.
+$vaParams = [ordered]@{
+    "КаталогФич"                                      = $features
+    "КаталогПроекта"                                  = $repoRoot
+    "ВыполнитьСценарии"                               = $true
+    "ДелатьОтчетВФорматеАллюр"                        = $false
+    "ЗавершитьРаботуСистемы"                          = $true
+    "ВыгружатьСтатусВыполненияСценариевВФайл"         = $true
+    "ПутьКФайлуДляВыгрузкиСтатусаВыполненияСценариев" = $statusFile
+    "ЛогироватьЭТоВФайл"                              = $true
+    "ИмяФайлаЛогВыполненияСценариев"                  = $logFile
+    "ПутьКЛогуVanessaWeb"                             = $logFile
+}
+$vaParams | ConvertTo-Json | Set-Content -Path $paramsFile -Encoding UTF8
 
 Write-Host "Запуск Vanessa Automation..."
 Write-Host "  платформа: $v8"
@@ -35,7 +63,7 @@ $argumentList = @(
     "/DisableStartupDialogs",
     "/DisableStartupMessages",
     "/Out", $outFile,
-    "/CStartFeaturePlayer;VAParams=$outDir\VAParams.json"
+    "/CStartFeaturePlayer;VAParams=$paramsFile"
 )
 
 $p = Start-Process -FilePath $v8 -ArgumentList $argumentList -PassThru
@@ -64,9 +92,6 @@ if (Test-Path $outFile) {
 Write-Host ""
 Write-Host "=== Итог прогона ==="
 
-$logFile    = Join-Path $outDir "vanessa.log"
-$statusFile = Join-Path $outDir "status.log"
-
 if (Test-Path $logFile) {
     $log = Get-Content $logFile -Encoding UTF8
     $scenarioNames = $log | Select-String -Pattern 'Сценарий:\s*(.+)$' | ForEach-Object { $_.Matches[0].Groups[1].Value.Trim() }
@@ -85,4 +110,4 @@ if (Test-Path $statusFile) {
 }
 
 Write-Host ""
-Read-Host "Нажмите Enter для закрытия"
+Write-Host "Логи прогона: $outDir"
