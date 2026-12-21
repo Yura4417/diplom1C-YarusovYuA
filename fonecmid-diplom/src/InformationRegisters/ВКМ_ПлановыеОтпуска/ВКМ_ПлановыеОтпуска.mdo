@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d32965f-e466-4b07-944f-de8fd5de866f">
+  <producedTypes>
+    <selectionType typeId="b600676a-aada-44fe-a2a1-e20573285ba6" valueTypeId="9d1143a4-e385-4200-a9e8-2c5841a15d86"/>
+    <listType typeId="33eddff1-64d8-4387-b888-b7191d6322d7" valueTypeId="543d0249-ae55-48c8-9c03-d28b12168ba9"/>
+    <managerType typeId="ff7e225f-1802-4eb2-a2a3-719abbfefbc5" valueTypeId="bb91e912-ab56-4c0b-b487-214c8e7a6253"/>
+    <recordSetType typeId="ac120882-26a1-431d-9760-b5964763d296" valueTypeId="a167fb32-5eb3-4db7-ae96-38d04889234b"/>
+    <recordKeyType typeId="62559f20-19e2-4a90-83ef-b5d4e02e3780" valueTypeId="3ddb15e5-b506-48a3-bfa7-100edbd8de47"/>
+    <recordType typeId="ef90d59d-1af1-40b2-ba70-96fcf88595c7" valueTypeId="ee8d1b91-aeb1-4cba-99a4-2dba0a9064e0"/>
+    <recordManagerType typeId="1f8f3dfb-6282-4a30-a485-f6c4af4997f5" valueTypeId="86436b4f-4ac0-4373-b00b-8b137f8e3d68"/>
+  </producedTypes>
+  <name>ВКМ_ПлановыеОтпуска</name>
+  <synonym>
+    <key>ru</key>
+    <value>Плановые отпуска</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="8f1bc918-938f-422b-be2c-cc96ea6ebb3b">
+    <name>ВКМ_ДнейОтпуска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дней отпуска</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="34e31615-57dc-42b3-a06f-ff5ba84b3361">
+    <name>Сотрудник</name>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="1644c40b-9096-4633-8d6e-0ea8c49fef8a">
+    <name>ВКМ_Год</name>
+    <synonym>
+      <key>ru</key>
+      <value>Год</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

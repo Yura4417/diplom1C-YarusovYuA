@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b9c4417-185e-46c8-a162-c7d120050f9f">
+  <producedTypes>
+    <objectType typeId="90b970d8-a71c-4b2a-b5bd-a8e3c8835d73" valueTypeId="8fc8275c-e6ec-4e8d-9a39-643d613d8ce1"/>
+    <refType typeId="c66cda9d-628c-4eba-8dae-a13947b47e3f" valueTypeId="08a77043-fc8b-486f-86ab-361affa5bfe0"/>
+    <selectionType typeId="f127f843-b26e-42c1-919f-a36c95e7eed2" valueTypeId="9bd20f20-d3b0-4d6a-8258-b4e138efac5d"/>
+    <listType typeId="0d412cf4-92ef-4d1f-a525-c82c5a2640cf" valueTypeId="1b97ea78-1032-42a4-a1f2-6a962294cdb6"/>
+    <managerType typeId="b84ce102-2523-4daf-8136-046675ecc49c" valueTypeId="267c8d60-f5c1-4512-9a07-cc900520a04a"/>
+  </producedTypes>
+  <name>ВКМ_УведомленияТелеграмБоту</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления телеграм-боту</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Уведомление телеграм-боту</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="c2db6481-41ed-4cdf-b753-8d35baffc2d4">
+    <name>ВКМ_ТекстСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст сообщения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="06efdde4-1240-4d71-a211-5b398972c38d">
+    <name>ВКМ_ДатаСоздания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата создания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="76725536-0690-477d-a340-46be697eb443">
+  <producedTypes>
+    <objectType typeId="b4a143f5-1004-4ec5-9ec2-3af8811eb943" valueTypeId="ed0050de-e2de-4c1e-b1c0-55d38b768e1e"/>
+    <refType typeId="0aaf198c-4bbc-4653-bc1c-96cc7a3b13e0" valueTypeId="405c6433-5049-47ca-ba96-d737c6d65ea7"/>
+    <selectionType typeId="d834c06d-7fc8-48ac-9521-fe26164f4a15" valueTypeId="cfdc21a6-5439-4237-9cf6-77924bbec981"/>
+    <listType typeId="d98122a7-119c-4341-a0f4-2f9f66f0024b" valueTypeId="d98d94b9-cdf8-4300-96e7-5bb42bbcf7ec"/>
+    <managerType typeId="52f8ec0f-8fbe-4375-a0ae-c0d1c103cb0c" valueTypeId="ace1ede7-75c0-4b4c-8dd0-5151c59dde39"/>
+    <displacingCalculationTypesType typeId="3c21b55b-7291-4845-a1c4-72e9ce7e5463" valueTypeId="d0b3711f-1225-43a6-acda-696c38bf6a69"/>
+    <displacingCalculationTypesRowType typeId="0f8b4842-bda8-4bbe-9048-54fc1c51ba11" valueTypeId="df66fd1f-048a-4e18-bf2b-67b354b69238"/>
+    <baseCalculationTypesType typeId="01261929-eacd-43df-bc8a-b14031f1bbc2" valueTypeId="fda7a6ff-ac3c-460b-941a-54c6a33fe0a5"/>
+    <baseCalculationTypesRowType typeId="d64c4b22-dba5-435a-9bd4-ee51459b9caf" valueTypeId="5163ed5d-315b-409d-a0ea-d70eca1f9e2c"/>
+    <leadingCalculationTypesType typeId="07fa1527-1081-405b-b24a-106232f3b360" valueTypeId="cb80c930-f6cf-4249-9028-c6e608f1eed0"/>
+    <leadingCalculationTypesRowType typeId="9bb3f15c-c97e-4cca-aa38-ad65c9f1478b" valueTypeId="375f03a8-79e4-4f69-bf17-507e31ab59a6"/>
+  </producedTypes>
+  <name>ВКМ_ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Основное начисление</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </listPresentation>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <predefined>
+    <items id="87bab051-d577-46d8-bb7d-345078618832">
+      <name>ВКМ_Оклад</name>
+      <description>Оклад</description>
+    </items>
+    <items id="9749a921-f4c7-424d-894f-b39c1466acc5">
+      <name>ВКМ_ПроцентОтРабот</name>
+      <description>Процент от работ</description>
+    </items>
+    <items id="190a76bc-0ade-4013-a886-21464de1f6b0">
+      <name>ВКМ_Отпускные</name>
+      <description>Отпускные</description>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>

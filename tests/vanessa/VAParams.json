@@ -1,0 +1,11 @@
+{
+    "КаталогФич": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom\\tests\\features",
+    "КаталогПроекта": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom",
+    "ВыполнитьСценарии": true,
+    "ДелатьОтчетВФорматеАллюр": false,
+    "ЗавершитьРаботуСистемы": true,
+    "ВыгружатьСтатусВыполненияСценариевВФайл": true,
+    "ПутьКФайлуДляВыгрузкиСтатусаВыполненияСценариев": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom\\tests\\vanessa\\status.log",
+    "ЛогироватьЭТоВФайл": true,
+    "ПутьКЛогуVanessaWeb": "C:\\Users\\Yura\\git\\fonemcid-diplom\\fonemcid-diplom\\tests\\vanessa\\vanessa.log"
+}

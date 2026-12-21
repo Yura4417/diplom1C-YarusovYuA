@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="95347dff-0964-4167-ac6f-5aceebf8f3e6">
+  <name>ВКМ_РасчетЗарплатыИОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расчет зарплаты и отпусков</value>
+  </synonym>
+</mdclass:Role>
