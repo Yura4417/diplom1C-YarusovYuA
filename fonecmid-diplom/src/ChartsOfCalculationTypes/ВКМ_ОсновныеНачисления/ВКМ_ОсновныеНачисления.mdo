@@ -58,6 +58,8 @@
       <displaced>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_Оклад</displaced>
       <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_Оклад</base>
       <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_ПроцентОтРабот</base>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_Оклад</leading>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_ПроцентОтРабот</leading>
     </items>
     <items id="9749a921-f4c7-424d-894f-b39c1466acc5">
       <name>ВКМ_ПроцентОтРабот</name>
