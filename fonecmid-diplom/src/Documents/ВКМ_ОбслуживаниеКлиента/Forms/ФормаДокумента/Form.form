@@ -96,6 +96,10 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Объект.ВКМ_Клиент</segments>
       </dataPath>
+      <handlers>
+        <event>OnChange</event>
+        <name>ВКМ_КлиентПриИзменении</name>
+      </handlers>
       <extendedTooltip>
         <name>ВКМ_КлиентРасширеннаяПодсказка</name>
         <id>9</id>
@@ -121,6 +125,7 @@
         <autoMaxHeight>true</autoMaxHeight>
         <wrap>true</wrap>
         <extendedEditMultipleValues>true</extendedEditMultipleValues>
+        <quickChoice>false</quickChoice>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
