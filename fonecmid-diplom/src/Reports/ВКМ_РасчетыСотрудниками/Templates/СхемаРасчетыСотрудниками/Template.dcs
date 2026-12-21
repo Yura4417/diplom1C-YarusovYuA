@@ -49,28 +49,32 @@
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
-	Остатки.Сотрудник КАК Сотрудник,
-	СУММА(Остатки.СуммаОстаток) КАК ЗадолженностьНачало,
+	Взаиморасчеты.Сотрудник КАК Сотрудник,
+	СУММА(Взаиморасчеты.Сумма) КАК ЗадолженностьНачало,
 	0 КАК Начислено,
 	0 КАК Выплачено,
 	0 КАК ЗадолженностьКонец
 ИЗ
-	РегистрНакопления.ВКМ_ВзаиморасчетыССотрудниками.Остатки(&amp;НачалоПериода) КАК Остатки
+	РегистрНакопления.ВКМ_ВзаиморасчетыССотрудниками КАК Взаиморасчеты
+ГДЕ
+	Взаиморасчеты.Период &lt; &amp;НачалоПериода
 СГРУППИРОВАТЬ ПО
-	Остатки.Сотрудник
+	Взаиморасчеты.Сотрудник
 
 ОБЪЕДИНИТЬ ВСЕ
 
 ВЫБРАТЬ
-	Остатки.Сотрудник,
+	Взаиморасчеты.Сотрудник,
 	0,
 	0,
 	0,
-	СУММА(Остатки.СуммаОстаток)
+	СУММА(Взаиморасчеты.Сумма)
 ИЗ
-	РегистрНакопления.ВКМ_ВзаиморасчетыССотрудниками.Остатки(&amp;КонецПериода) КАК Остатки
+	РегистрНакопления.ВКМ_ВзаиморасчетыССотрудниками КАК Взаиморасчеты
+ГДЕ
+	Взаиморасчеты.Период &lt; ДОБАВИТЬКДАТЕ(&amp;КонецПериода, СЕКУНДА, 1)
 СГРУППИРОВАТЬ ПО
-	Остатки.Сотрудник
+	Взаиморасчеты.Сотрудник
 
 ОБЪЕДИНИТЬ ВСЕ
 
@@ -155,6 +159,7 @@
 		<valueType>
 			<v8:Type>v8:StandardPeriod</v8:Type>
 		</valueType>
+		<value xsi:nil="true"/>
 		<useRestriction>false</useRestriction>
 	</parameter>
 	<parameter>
@@ -171,6 +176,7 @@
 				<v8:DateFractions>DateTime</v8:DateFractions>
 			</v8:DateQualifiers>
 		</valueType>
+		<value xsi:nil="true"/>
 		<useRestriction>true</useRestriction>
 		<expression>&amp;Период.ДатаНачала</expression>
 	</parameter>
@@ -188,51 +194,10 @@
 				<v8:DateFractions>DateTime</v8:DateFractions>
 			</v8:DateQualifiers>
 		</valueType>
+		<value xsi:nil="true"/>
 		<useRestriction>true</useRestriction>
 		<expression>&amp;Период.ДатаОкончания</expression>
 	</parameter>
-	<defaultSettings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
-		<dcsset:selection>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>Сотрудник</dcsset:field>
-			</dcsset:item>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>ЗадолженностьНачало</dcsset:field>
-			</dcsset:item>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>Начислено</dcsset:field>
-			</dcsset:item>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>Выплачено</dcsset:field>
-			</dcsset:item>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>ЗадолженностьКонец</dcsset:field>
-			</dcsset:item>
-		</dcsset:selection>
-		<dcsset:item xsi:type="dcsset:StructureItemGroup">
-			<dcsset:groupItems>
-				<dcsset:item xsi:type="dcsset:GroupItemField">
-					<dcsset:field>Сотрудник</dcsset:field>
-					<dcsset:groupType>Items</dcsset:groupType>
-					<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
-				</dcsset:item>
-			</dcsset:groupItems>
-			<dcsset:order>
-				<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
-			</dcsset:order>
-			<dcsset:selection>
-				<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-			</dcsset:selection>
-			<dcsset:item xsi:type="dcsset:StructureItemGroup">
-				<dcsset:order>
-					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
-				</dcsset:order>
-				<dcsset:selection>
-					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-				</dcsset:selection>
-			</dcsset:item>
-		</dcsset:item>
-	</defaultSettings>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="xs:string">Расчеты с сотрудниками</dcsset:presentation>
@@ -257,6 +222,9 @@
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">FromBeginningOfThisYear</v8:variant>
+					</dcscor:value>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">
@@ -273,14 +241,6 @@
 				<dcsset:selection>
 					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 				</dcsset:selection>
-				<dcsset:item xsi:type="dcsset:StructureItemGroup">
-					<dcsset:order>
-						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
-					</dcsset:order>
-					<dcsset:selection>
-						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-					</dcsset:selection>
-				</dcsset:item>
 			</dcsset:item>
 		</dcsset:settings>
 	</settingsVariant>

@@ -10,8 +10,8 @@
 			</item>
 		</filter>
 		<appearance>
-			<dcscor:item>
-				<dcscor:parameter>BackColor</dcscor:parameter>
+			<dcscor:item xsi:type="SettingsParameterValue">
+				<dcscor:parameter>ЦветФона</dcscor:parameter>
 				<dcscor:value xsi:type="v8ui:Color">#FFCCCC</dcscor:value>
 			</dcscor:item>
 		</appearance>

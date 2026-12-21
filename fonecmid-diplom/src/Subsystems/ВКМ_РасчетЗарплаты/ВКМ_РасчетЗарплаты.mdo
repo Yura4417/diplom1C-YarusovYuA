@@ -25,4 +25,8 @@
   <content>Document.ВКМ_ВыплатаЗарплаты</content>
   <content>Report.ВКМ_РасчетыСотрудниками</content>
   <content>Report.ВКМ_РасходЗапланированныхОтпусков</content>
+  <content>InformationRegister.ВКМ_ПлановыеОтпуска</content>
+  <content>InformationRegister.ВКМ_ФактическиеОтпуска</content>
+  <content>InformationRegister.ВКМ_ГрафикРаботы</content>
+  <content>Report.ВКМ_ВыработкаСпециалистов</content>
 </mdclass:Subsystem>

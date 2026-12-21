@@ -40,4 +40,5 @@
   <content>CommonModule.ВКМ_ОбслуживаниеКлиентаСервер</content>
   <content>CommonModule.ВКМ_МассовоеСозданиеАктовСервер</content>
   <content>CommonModule.ВКМ_Телеграм</content>
+  <content>InformationRegister.ВКМ_ГрафикРаботы</content>
 </mdclass:Subsystem>

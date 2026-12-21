@@ -16,6 +16,11 @@
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <periodicity>Month</periodicity>
+  <actionPeriod>true</actionPeriod>
+  <basePeriod>true</basePeriod>
+  <schedule>InformationRegister.ВКМ_ГрафикРаботы</schedule>
+  <scheduleValue>InformationRegister.ВКМ_ГрафикРаботы.Resource.Часов</scheduleValue>
+  <scheduleDate>InformationRegister.ВКМ_ГрафикРаботы.Dimension.Дата</scheduleDate>
   <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления</chartOfCalculationTypes>
   <dataLockControlMode>Managed</dataLockControlMode>
   <resources uuid="f211b014-086e-478a-8492-b40079542046">
@@ -40,4 +45,17 @@
     <maxValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
   </dimensions>
+  <recalculations uuid="244e05da-4a64-41a1-92ec-ef4c9ba42e80">
+    <producedTypes>
+      <recordType typeId="f3c1124f-167b-400a-89a2-67f620c9cce5" valueTypeId="baafa965-3e49-4803-96b9-4678ed865f91"/>
+      <managerType typeId="a7ecb0bc-1530-4de0-a894-b6984acddbb5" valueTypeId="0c7ca3da-e4c4-4e95-a6d6-b35316abec0a"/>
+      <recordSetType typeId="0d773a1d-7c49-4381-9825-ebd91286ca18" valueTypeId="8c7a51ec-d805-4a31-ae2a-9b305acad7de"/>
+    </producedTypes>
+    <name>ВКМ_Перерасчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перерасчет</value>
+    </synonym>
+    <dataLockControlMode>Managed</dataLockControlMode>
+  </recalculations>
 </mdclass:CalculationRegister>

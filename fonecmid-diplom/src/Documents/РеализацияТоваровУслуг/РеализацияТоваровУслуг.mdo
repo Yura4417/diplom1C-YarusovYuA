@@ -202,9 +202,7 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
-    </fillValue>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -411,7 +409,7 @@
     </attributes>
   </tabularSections>
   <templates uuid="c7c7d937-40f2-444b-91ce-f5461abdaf6b">
-    <name>ВКМ_АктОбОказанныхУслугах</name>
+    <name>ПФ_MXL_ВКМ_АктОбОказанныхУслугах</name>
     <synonym>
       <key>ru</key>
       <value>Акт об оказанных услугах</value>

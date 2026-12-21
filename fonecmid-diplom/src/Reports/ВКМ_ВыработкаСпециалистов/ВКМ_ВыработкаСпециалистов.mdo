@@ -10,7 +10,11 @@
     <value>Выработка специалистов</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ВКМ_ВыработкаСпециалистов.Form.ФормаОтчета</defaultForm>
   <mainDataCompositionSchema>Report.ВКМ_ВыработкаСпециалистов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="0463a15b-5206-4639-88b6-db403267c3e0">
+    <name>ФормаОтчета</name>
+  </forms>
   <templates uuid="dc80129d-bb8a-41b3-9431-daca8b09ff15">
     <name>ОсновнаяСхемаКомпоновкиДанных</name>
     <synonym>

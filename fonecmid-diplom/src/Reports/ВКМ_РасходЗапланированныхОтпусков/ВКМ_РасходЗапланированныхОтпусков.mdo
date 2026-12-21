@@ -10,7 +10,11 @@
     <value>Расход запланированных отпусков</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ВКМ_РасходЗапланированныхОтпусков.Form.ФормаОтчета</defaultForm>
   <mainDataCompositionSchema>Report.ВКМ_РасходЗапланированныхОтпусков.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="6e52017a-98ae-473a-b929-2f7766416568">
+    <name>ФормаОтчета</name>
+  </forms>
   <templates uuid="b19068ae-5d38-4d87-81ec-d57d011d5877">
     <name>ОсновнаяСхемаКомпоновкиДанных</name>
     <synonym>

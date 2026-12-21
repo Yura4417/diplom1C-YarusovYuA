@@ -16,6 +16,12 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ДнейПоПлану</dataPath>
 			<field>ДнейПоПлану</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дней по плану</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ДнейФактически</dataPath>
@@ -29,28 +35,30 @@
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
-	Плановые.Сотрудник КАК Сотрудник,
-	СУММА(Плановые.ВКМ_ДнейОтпуска) КАК ДнейПоПлану,
-	0 КАК ДнейФактически
+	ЕСТЬNULL(Плановые.Сотрудник, Фактические.Сотрудник) КАК Сотрудник,
+	ЕСТЬNULL(Плановые.ДнейПоПлану, 0) КАК ДнейПоПлану,
+	ЕСТЬNULL(Фактические.ДнейФактически, 0) КАК ДнейФактически
 ИЗ
-	РегистрСведений.ВКМ_ПлановыеОтпуска КАК Плановые
-ГДЕ
-	Плановые.ВКМ_Год = ГОД(&amp;НачалоПериода)
-СГРУППИРОВАТЬ ПО
-	Плановые.Сотрудник
-
-ОБЪЕДИНИТЬ ВСЕ
-
-ВЫБРАТЬ
-	Фактические.Сотрудник,
-	0,
-	СУММА(Фактические.ВКМ_ДнейОтпуска)
-ИЗ
-	РегистрСведений.ВКМ_ФактическиеОтпуска КАК Фактические
-ГДЕ
-	Фактические.ВКМ_Год = ГОД(&amp;НачалоПериода)
-СГРУППИРОВАТЬ ПО
-	Фактические.Сотрудник</query>
+	(ВЫБРАТЬ
+		ПлановыеОтпуска.Сотрудник КАК Сотрудник,
+		СУММА(ПлановыеОтпуска.ВКМ_ДнейОтпуска) КАК ДнейПоПлану
+	ИЗ
+		РегистрСведений.ВКМ_ПлановыеОтпуска КАК ПлановыеОтпуска
+	ГДЕ
+		ПлановыеОтпуска.ВКМ_Год = ГОД(&amp;НачалоПериода)
+	СГРУППИРОВАТЬ ПО
+		ПлановыеОтпуска.Сотрудник) КАК Плановые
+	ПОЛНОЕ СОЕДИНЕНИЕ
+	(ВЫБРАТЬ
+		ФактическиеОтпуска.Сотрудник КАК Сотрудник,
+		СУММА(ФактическиеОтпуска.ВКМ_ДнейОтпуска) КАК ДнейФактически
+	ИЗ
+		РегистрСведений.ВКМ_ФактическиеОтпуска КАК ФактическиеОтпуска
+	ГДЕ
+		ФактическиеОтпуска.ВКМ_Год = ГОД(&amp;НачалоПериода)
+	СГРУППИРОВАТЬ ПО
+		ФактическиеОтпуска.Сотрудник) КАК Фактические
+	ПО Плановые.Сотрудник = Фактические.Сотрудник</query>
 	</dataSet>
 	<totalField>
 		<dataPath>ДнейПоПлану</dataPath>
@@ -66,6 +74,7 @@
 		<valueType>
 			<v8:Type>v8:StandardPeriod</v8:Type>
 		</valueType>
+		<value xsi:nil="true"/>
 		<useRestriction>false</useRestriction>
 	</parameter>
 	<parameter>
@@ -82,45 +91,10 @@
 				<v8:DateFractions>DateTime</v8:DateFractions>
 			</v8:DateQualifiers>
 		</valueType>
+		<value xsi:nil="true"/>
 		<useRestriction>true</useRestriction>
 		<expression>&amp;Период.ДатаНачала</expression>
 	</parameter>
-	<defaultSettings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
-		<dcsset:selection>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>Сотрудник</dcsset:field>
-			</dcsset:item>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>ДнейПоПлану</dcsset:field>
-			</dcsset:item>
-			<dcsset:item xsi:type="dcsset:SelectedItemField">
-				<dcsset:field>ДнейФактически</dcsset:field>
-			</dcsset:item>
-		</dcsset:selection>
-		<dcsset:item xsi:type="dcsset:StructureItemGroup">
-			<dcsset:groupItems>
-				<dcsset:item xsi:type="dcsset:GroupItemField">
-					<dcsset:field>Сотрудник</dcsset:field>
-					<dcsset:groupType>Items</dcsset:groupType>
-					<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
-				</dcsset:item>
-			</dcsset:groupItems>
-			<dcsset:order>
-				<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
-			</dcsset:order>
-			<dcsset:selection>
-				<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-			</dcsset:selection>
-			<dcsset:item xsi:type="dcsset:StructureItemGroup">
-				<dcsset:order>
-					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
-				</dcsset:order>
-				<dcsset:selection>
-					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-				</dcsset:selection>
-			</dcsset:item>
-		</dcsset:item>
-	</defaultSettings>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="xs:string">Расход запланированных отпусков</dcsset:presentation>
@@ -139,6 +113,7 @@
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">
@@ -147,6 +122,8 @@
 						<dcsset:field>Сотрудник</dcsset:field>
 						<dcsset:groupType>Items</dcsset:groupType>
 						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
 					</dcsset:item>
 				</dcsset:groupItems>
 				<dcsset:order>
@@ -155,14 +132,6 @@
 				<dcsset:selection>
 					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 				</dcsset:selection>
-				<dcsset:item xsi:type="dcsset:StructureItemGroup">
-					<dcsset:order>
-						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
-					</dcsset:order>
-					<dcsset:selection>
-						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-					</dcsset:selection>
-				</dcsset:item>
 			</dcsset:item>
 		</dcsset:settings>
 	</settingsVariant>

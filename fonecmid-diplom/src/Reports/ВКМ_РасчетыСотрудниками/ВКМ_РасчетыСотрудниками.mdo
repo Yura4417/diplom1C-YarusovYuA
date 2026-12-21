@@ -10,12 +10,16 @@
     <value>Расчеты с сотрудниками</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <mainDataCompositionSchema>Report.ВКМ_РасчетыСотрудниками.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
-  <templates uuid="b7649441-b1b2-4da0-abfd-9511a9696856">
-    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+  <defaultForm>Report.ВКМ_РасчетыСотрудниками.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ВКМ_РасчетыСотрудниками.Template.СхемаРасчетыСотрудниками</mainDataCompositionSchema>
+  <forms uuid="53b52e86-9787-420a-b8ed-f5f8a3eda1d9">
+    <name>ФормаОтчета</name>
+  </forms>
+  <templates uuid="c0b48ac5-ce6a-4bf9-b73a-1a5601d3131c">
+    <name>СхемаРасчетыСотрудниками</name>
     <synonym>
       <key>ru</key>
-      <value>Основная схема компоновки данных</value>
+      <value>Схема расчета с сотрудниками</value>
     </synonym>
     <templateType>DataCompositionSchema</templateType>
   </templates>

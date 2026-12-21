@@ -10,7 +10,11 @@
     <value>Анализ выставленных актов</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ВКМ_АнализВыставленныхАктов.Form.ФормаОтчета</defaultForm>
   <mainDataCompositionSchema>Report.ВКМ_АнализВыставленныхАктов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="8b8a504e-b5d2-4eec-93e6-fb1629263419">
+    <name>ФормаОтчета</name>
+  </forms>
   <templates uuid="399d5eeb-5ff7-4b2c-b2f6-48ffff00c829">
     <name>ОсновнаяСхемаКомпоновкиДанных</name>
     <synonym>

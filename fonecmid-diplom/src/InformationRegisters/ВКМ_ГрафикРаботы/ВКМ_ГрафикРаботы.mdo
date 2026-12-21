@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e67f9240-82c2-4b8c-aef1-fe30804d9eab">
+  <producedTypes>
+    <selectionType typeId="87c51956-b84d-4016-a610-d1a7d89f80e1" valueTypeId="b146f8f8-7c7d-4349-bd34-0c3eb9816287"/>
+    <listType typeId="bdbe5172-4cca-4adc-8aba-5e80bc192877" valueTypeId="c3b5614f-a372-4548-bc00-be585e31cb0c"/>
+    <managerType typeId="8cca038f-cc34-4f46-9dce-3fd7fdbbc5fe" valueTypeId="d4fd228a-2f03-48e5-a9a6-2d9b964d9d1e"/>
+    <recordSetType typeId="e02bfd4f-2488-4ad3-8066-09de42a7a5e8" valueTypeId="7a4c00cb-bb9b-4912-9137-2d70e5433749"/>
+    <recordKeyType typeId="cd12ca26-623e-443a-8265-ef904cbb29eb" valueTypeId="440eee00-ed13-4f3e-af68-7e51e458e74d"/>
+    <recordType typeId="76ed5484-73bc-431e-9d7f-7801e2865bc4" valueTypeId="7bd349c2-3861-49be-a7fe-4217bafe98d1"/>
+    <recordManagerType typeId="86b915c3-71c1-4380-ac23-c6f3a812b4ce" valueTypeId="a1553c9c-6195-4790-9667-2fd0444f41d9"/>
+  </producedTypes>
+  <name>ВКМ_ГрафикРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>График работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>График работы</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Графики работы</value>
+  </listPresentation>
+  <resources uuid="ee3aecd6-338e-44ef-ac52-fafade43e800">
+    <name>Часов</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="a62b01af-23c6-4953-96be-ed55c5ad5663">
+    <name>Дата</name>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

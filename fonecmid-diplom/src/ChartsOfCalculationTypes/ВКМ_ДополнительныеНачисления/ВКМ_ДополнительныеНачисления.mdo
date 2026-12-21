@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:ChartOfCalculationTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fced31c0-7b9a-45c3-9af5-5d3cf7078636">
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fced31c0-7b9a-45c3-9af5-5d3cf7078636">
   <producedTypes>
     <objectType typeId="1fcecf35-65a4-41a2-93fb-84558979445b" valueTypeId="ace31245-16b4-4baa-9681-0bad76df2b0a"/>
     <refType typeId="bc15bb02-149b-4d19-96b3-1ab9a9794789" valueTypeId="3f0603a9-be34-49fd-819c-d3ac4d50999d"/>
@@ -42,6 +42,9 @@
     <items id="5ba23a72-6b52-4d63-9bfa-8c42fc58b3c1">
       <name>ВКМ_Премия</name>
       <description>Премия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
     </items>
   </predefined>
 </mdclass:ChartOfCalculationTypes>
