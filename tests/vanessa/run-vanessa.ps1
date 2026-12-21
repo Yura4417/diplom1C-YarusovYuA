@@ -8,7 +8,7 @@ $ErrorActionPreference = "Stop"
 
 $v8     = "C:\Program Files (x86)\1cv8\8.3.27.2342\bin\1cv8.exe"
 $epf    = "C:\1C_Инструменты\vanessa-automation-single.epf"
-$base   = "C:\Users\Yura\Documents\InfoBase2"
+$base   = "C:\Users\Yura\Documents\fonemcid-db"
 $user   = "Администратор"
 $outDir = Join-Path $env:TEMP "vanessa-fonecmid"
 
