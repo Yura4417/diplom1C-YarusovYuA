@@ -115,6 +115,66 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
+    <attributes uuid="ec2b0b45-4684-4c4f-9629-f989dcee0c82">
+      <name>ВКМ_ПериодДействияНачало</name>
+      <synonym>
+        <key>ru</key>
+        <value>Период действия с</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="4f882a55-0f03-407b-8a25-57d1b2b3e532">
+      <name>ВКМ_ПериодДействияКонец</name>
+      <synonym>
+        <key>ru</key>
+        <value>Период действия по</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="4549ed02-6e53-4fb6-bd39-607361880517">
+      <name>ВКМ_БазовыйПериодНачало</name>
+      <synonym>
+        <key>ru</key>
+        <value>Базовый период с</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="c09ae03b-2672-4fbe-bb81-311e3aaf49d6">
+      <name>ВКМ_БазовыйПериодКонец</name>
+      <synonym>
+        <key>ru</key>
+        <value>Базовый период по</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
   </tabularSections>
   <tabularSections uuid="10d906ec-8262-4dfa-b098-ba87e8960d40">
     <producedTypes>
