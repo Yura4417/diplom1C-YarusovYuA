@@ -131,30 +131,34 @@
       <id>12</id>
       <items xsi:type="form:Table">
         <name>ВКМ_Начисления</name>
-        <id>14</id>
+        <id>70</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <dataPath xsi:type="form:DataPath">
-          <segments>Объект.ВКМ_Начисления</segments>
+          <segments>Объект.Начисления</segments>
         </dataPath>
         <titleLocation>None</titleLocation>
         <items xsi:type="form:FormField">
-          <name>ВКМ_НачисленияНомерСтроки</name>
-          <id>27</id>
+          <name>ВКМ_НачисленияВКМ_Начисления</name>
+          <id>83</id>
+          <title>
+            <key>ru</key>
+            <value>№</value>
+          </title>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Начисления.LineNumber</segments>
+            <segments>Объект.Начисления.LineNumber</segments>
           </dataPath>
           <extendedTooltip>
-            <name>ВКМ_НачисленияНомерСтрокиРасширеннаяПодсказка</name>
-            <id>29</id>
+            <name>ВКМ_НачисленияВКМ_НачисленияРасширеннаяПодсказка</name>
+            <id>85</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -163,44 +167,8 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ВКМ_НачисленияНомерСтрокиКонтекстноеМеню</name>
-            <id>28</id>
-            <autoFill>true</autoFill>
-          </contextMenu>
-          <type>LabelField</type>
-          <editMode>EnterOnInput</editMode>
-          <showInHeader>true</showInHeader>
-          <headerHorizontalAlign>Left</headerHorizontalAlign>
-          <showInFooter>true</showInFooter>
-          <extInfo xsi:type="form:LabelFieldExtInfo">
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-          </extInfo>
-        </items>
-        <items xsi:type="form:FormField">
-          <name>ВКМ_НачисленияСотрудник</name>
-          <id>30</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
-          <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Начисления.Сотрудник</segments>
-          </dataPath>
-          <extendedTooltip>
-            <name>ВКМ_НачисленияСотрудникРасширеннаяПодсказка</name>
-            <id>32</id>
-            <type>Label</type>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <extInfo xsi:type="form:LabelDecorationExtInfo">
-              <horizontalAlign>Left</horizontalAlign>
-            </extInfo>
-          </extendedTooltip>
-          <contextMenu>
-            <name>ВКМ_НачисленияСотрудникКонтекстноеМеню</name>
-            <id>31</id>
+            <name>ВКМ_НачисленияВКМ_НачисленияКонтекстноеМеню</name>
+            <id>84</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
@@ -212,26 +180,29 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
           </extInfo>
         </items>
         <items xsi:type="form:FormField">
-          <name>ВКМ_НачисленияВидРасчета</name>
-          <id>33</id>
+          <name>ВКМ_НачисленияВКМ_Начисления1</name>
+          <id>86</id>
+          <title>
+            <key>ru</key>
+            <value>Сотрудник</value>
+          </title>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Начисления.ВидРасчета</segments>
+            <segments>Объект.Начисления.Сотрудник</segments>
           </dataPath>
           <extendedTooltip>
-            <name>ВКМ_НачисленияВидРасчетаРасширеннаяПодсказка</name>
-            <id>35</id>
+            <name>ВКМ_НачисленияВКМ_Начисления1РасширеннаяПодсказка</name>
+            <id>88</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -240,8 +211,8 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ВКМ_НачисленияВидРасчетаКонтекстноеМеню</name>
-            <id>34</id>
+            <name>ВКМ_НачисленияВКМ_Начисления1КонтекстноеМеню</name>
+            <id>87</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
@@ -253,26 +224,29 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
           </extInfo>
         </items>
         <items xsi:type="form:FormField">
-          <name>ВКМ_НачисленияРезультат</name>
-          <id>36</id>
+          <name>ВКМ_НачисленияВКМ_Начисления2</name>
+          <id>89</id>
+          <title>
+            <key>ru</key>
+            <value>Вид расчёта</value>
+          </title>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Начисления.Результат</segments>
+            <segments>Объект.Начисления.ВидРасчета</segments>
           </dataPath>
           <extendedTooltip>
-            <name>ВКМ_НачисленияРезультатРасширеннаяПодсказка</name>
-            <id>38</id>
+            <name>ВКМ_НачисленияВКМ_Начисления2РасширеннаяПодсказка</name>
+            <id>91</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -281,8 +255,8 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ВКМ_НачисленияРезультатКонтекстноеМеню</name>
-            <id>37</id>
+            <name>ВКМ_НачисленияВКМ_Начисления2КонтекстноеМеню</name>
+            <id>90</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
@@ -294,7 +268,226 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ВКМ_НачисленияВКМ_Начисления3</name>
+          <id>92</id>
+          <title>
+            <key>ru</key>
+            <value>Результат</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Начисления.Результат</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ВКМ_НачисленияВКМ_Начисления3РасширеннаяПодсказка</name>
+            <id>94</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ВКМ_НачисленияВКМ_Начисления3КонтекстноеМеню</name>
+            <id>93</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ВКМ_НачисленияВКМ_Начисления4</name>
+          <id>95</id>
+          <title>
+            <key>ru</key>
+            <value>Начало периода действия</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Начисления.ПериодДействияНачало</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ВКМ_НачисленияВКМ_Начисления4РасширеннаяПодсказка</name>
+            <id>97</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ВКМ_НачисленияВКМ_Начисления4КонтекстноеМеню</name>
+            <id>96</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ВКМ_НачисленияВКМ_Начисления5</name>
+          <id>98</id>
+          <title>
+            <key>ru</key>
+            <value>Окончание периода действия</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Начисления.ПериодДействияКонец</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ВКМ_НачисленияВКМ_Начисления5РасширеннаяПодсказка</name>
+            <id>100</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ВКМ_НачисленияВКМ_Начисления5КонтекстноеМеню</name>
+            <id>99</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ВКМ_НачисленияВКМ_Начисления6</name>
+          <id>101</id>
+          <title>
+            <key>ru</key>
+            <value>Начало базового периода</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Начисления.БазовыйПериодНачало</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ВКМ_НачисленияВКМ_Начисления6РасширеннаяПодсказка</name>
+            <id>103</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ВКМ_НачисленияВКМ_Начисления6КонтекстноеМеню</name>
+            <id>102</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ВКМ_НачисленияВКМ_Начисления7</name>
+          <id>104</id>
+          <title>
+            <key>ru</key>
+            <value>Окончание базового периода</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Начисления.БазовыйПериодКонец</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ВКМ_НачисленияВКМ_Начисления7РасширеннаяПодсказка</name>
+            <id>106</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ВКМ_НачисленияВКМ_Начисления7КонтекстноеМеню</name>
+            <id>105</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
@@ -302,16 +495,16 @@
         </items>
         <autoCommandBar>
           <name>ВКМ_НачисленияКоманднаяПанель</name>
-          <id>16</id>
+          <id>71</id>
           <horizontalAlign>Left</horizontalAlign>
           <autoFill>true</autoFill>
         </autoCommandBar>
         <searchStringAddition>
           <name>ВКМ_НачисленияСтрокаПоиска</name>
-          <id>18</id>
+          <id>74</id>
           <extendedTooltip>
             <name>ВКМ_НачисленияСтрокаПоискаРасширеннаяПодсказка</name>
-            <id>20</id>
+            <id>76</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -321,7 +514,7 @@
           </extendedTooltip>
           <contextMenu>
             <name>ВКМ_НачисленияСтрокаПоискаКонтекстноеМеню</name>
-            <id>19</id>
+            <id>75</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <source>ВКМ_Начисления</source>
@@ -331,10 +524,10 @@
         </searchStringAddition>
         <viewStatusAddition>
           <name>ВКМ_НачисленияСостояниеПросмотра</name>
-          <id>21</id>
+          <id>80</id>
           <extendedTooltip>
             <name>ВКМ_НачисленияСостояниеПросмотраРасширеннаяПодсказка</name>
-            <id>23</id>
+            <id>82</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -344,7 +537,7 @@
           </extendedTooltip>
           <contextMenu>
             <name>ВКМ_НачисленияСостояниеПросмотраКонтекстноеМеню</name>
-            <id>22</id>
+            <id>81</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>ViewStatusAddition</type>
@@ -355,10 +548,10 @@
         </viewStatusAddition>
         <searchControlAddition>
           <name>ВКМ_НачисленияУправлениеПоиском</name>
-          <id>24</id>
+          <id>77</id>
           <extendedTooltip>
             <name>ВКМ_НачисленияУправлениеПоискомРасширеннаяПодсказка</name>
-            <id>26</id>
+            <id>79</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -368,7 +561,7 @@
           </extendedTooltip>
           <contextMenu>
             <name>ВКМ_НачисленияУправлениеПоискомКонтекстноеМеню</name>
-            <id>25</id>
+            <id>78</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>SearchControlAddition</type>
@@ -379,7 +572,7 @@
         </searchControlAddition>
         <extendedTooltip>
           <name>ВКМ_НачисленияРасширеннаяПодсказка</name>
-          <id>17</id>
+          <id>73</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -389,7 +582,7 @@
         </extendedTooltip>
         <contextMenu>
           <name>ВКМ_НачисленияКонтекстноеМеню</name>
-          <id>15</id>
+          <id>72</id>
           <autoFill>true</autoFill>
         </contextMenu>
         <changeRowSet>true</changeRowSet>
@@ -405,6 +598,7 @@
         <verticalScrollBar>AutoUse</verticalScrollBar>
         <horizontalLines>true</horizontalLines>
         <verticalLines>true</verticalLines>
+        <useAlternationRowColor>true</useAlternationRowColor>
         <autoInsertNewRow>true</autoInsertNewRow>
         <searchOnInput>Auto</searchOnInput>
         <initialListView>Auto</initialListView>
@@ -422,7 +616,7 @@
       </userVisible>
       <title>
         <key>ru</key>
-        <value>ВКМ_Начисления</value>
+        <value>Начисления</value>
       </title>
       <extendedTooltip>
         <name>ГруппаВКМ_НачисленияРасширеннаяПодсказка</name>
@@ -445,30 +639,34 @@
       <id>39</id>
       <items xsi:type="form:Table">
         <name>ВКМ_Удержания</name>
-        <id>41</id>
+        <id>107</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <dataPath xsi:type="form:DataPath">
-          <segments>Объект.ВКМ_Удержания</segments>
+          <segments>Объект.Удержания</segments>
         </dataPath>
         <titleLocation>None</titleLocation>
         <items xsi:type="form:FormField">
-          <name>ВКМ_УдержанияНомерСтроки</name>
-          <id>54</id>
+          <name>ВКМ_УдержанияВКМ_Удержания</name>
+          <id>120</id>
+          <title>
+            <key>ru</key>
+            <value>№</value>
+          </title>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Удержания.LineNumber</segments>
+            <segments>Объект.Удержания.LineNumber</segments>
           </dataPath>
           <extendedTooltip>
-            <name>ВКМ_УдержанияНомерСтрокиРасширеннаяПодсказка</name>
-            <id>56</id>
+            <name>ВКМ_УдержанияВКМ_УдержанияРасширеннаяПодсказка</name>
+            <id>122</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -477,44 +675,8 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ВКМ_УдержанияНомерСтрокиКонтекстноеМеню</name>
-            <id>55</id>
-            <autoFill>true</autoFill>
-          </contextMenu>
-          <type>LabelField</type>
-          <editMode>EnterOnInput</editMode>
-          <showInHeader>true</showInHeader>
-          <headerHorizontalAlign>Left</headerHorizontalAlign>
-          <showInFooter>true</showInFooter>
-          <extInfo xsi:type="form:LabelFieldExtInfo">
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-          </extInfo>
-        </items>
-        <items xsi:type="form:FormField">
-          <name>ВКМ_УдержанияСотрудник</name>
-          <id>57</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
-          <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Удержания.Сотрудник</segments>
-          </dataPath>
-          <extendedTooltip>
-            <name>ВКМ_УдержанияСотрудникРасширеннаяПодсказка</name>
-            <id>59</id>
-            <type>Label</type>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <extInfo xsi:type="form:LabelDecorationExtInfo">
-              <horizontalAlign>Left</horizontalAlign>
-            </extInfo>
-          </extendedTooltip>
-          <contextMenu>
-            <name>ВКМ_УдержанияСотрудникКонтекстноеМеню</name>
-            <id>58</id>
+            <name>ВКМ_УдержанияВКМ_УдержанияКонтекстноеМеню</name>
+            <id>121</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
@@ -526,26 +688,29 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
           </extInfo>
         </items>
         <items xsi:type="form:FormField">
-          <name>ВКМ_УдержанияВидРасчета</name>
-          <id>60</id>
+          <name>ВКМ_УдержанияВКМ_Удержания1</name>
+          <id>123</id>
+          <title>
+            <key>ru</key>
+            <value>Сотрудник</value>
+          </title>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Удержания.ВидРасчета</segments>
+            <segments>Объект.Удержания.Сотрудник</segments>
           </dataPath>
           <extendedTooltip>
-            <name>ВКМ_УдержанияВидРасчетаРасширеннаяПодсказка</name>
-            <id>62</id>
+            <name>ВКМ_УдержанияВКМ_Удержания1РасширеннаяПодсказка</name>
+            <id>125</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -554,8 +719,8 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ВКМ_УдержанияВидРасчетаКонтекстноеМеню</name>
-            <id>61</id>
+            <name>ВКМ_УдержанияВКМ_Удержания1КонтекстноеМеню</name>
+            <id>124</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
@@ -567,26 +732,29 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
           </extInfo>
         </items>
         <items xsi:type="form:FormField">
-          <name>ВКМ_УдержанияРезультат</name>
-          <id>63</id>
+          <name>ВКМ_УдержанияВКМ_Удержания2</name>
+          <id>126</id>
+          <title>
+            <key>ru</key>
+            <value>Вид расчёта</value>
+          </title>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.ВКМ_Удержания.Результат</segments>
+            <segments>Объект.Удержания.ВидРасчета</segments>
           </dataPath>
           <extendedTooltip>
-            <name>ВКМ_УдержанияРезультатРасширеннаяПодсказка</name>
-            <id>65</id>
+            <name>ВКМ_УдержанияВКМ_Удержания2РасширеннаяПодсказка</name>
+            <id>128</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -595,8 +763,8 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ВКМ_УдержанияРезультатКонтекстноеМеню</name>
-            <id>64</id>
+            <name>ВКМ_УдержанияВКМ_Удержания2КонтекстноеМеню</name>
+            <id>127</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
@@ -608,7 +776,50 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ВКМ_УдержанияВКМ_Удержания3</name>
+          <id>129</id>
+          <title>
+            <key>ru</key>
+            <value>Результат</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.Удержания.Результат</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ВКМ_УдержанияВКМ_Удержания3РасширеннаяПодсказка</name>
+            <id>131</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ВКМ_УдержанияВКМ_Удержания3КонтекстноеМеню</name>
+            <id>130</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
@@ -616,16 +827,16 @@
         </items>
         <autoCommandBar>
           <name>ВКМ_УдержанияКоманднаяПанель</name>
-          <id>43</id>
+          <id>108</id>
           <horizontalAlign>Left</horizontalAlign>
           <autoFill>true</autoFill>
         </autoCommandBar>
         <searchStringAddition>
           <name>ВКМ_УдержанияСтрокаПоиска</name>
-          <id>45</id>
+          <id>111</id>
           <extendedTooltip>
             <name>ВКМ_УдержанияСтрокаПоискаРасширеннаяПодсказка</name>
-            <id>47</id>
+            <id>113</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -635,7 +846,7 @@
           </extendedTooltip>
           <contextMenu>
             <name>ВКМ_УдержанияСтрокаПоискаКонтекстноеМеню</name>
-            <id>46</id>
+            <id>112</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <source>ВКМ_Удержания</source>
@@ -645,10 +856,10 @@
         </searchStringAddition>
         <viewStatusAddition>
           <name>ВКМ_УдержанияСостояниеПросмотра</name>
-          <id>48</id>
+          <id>117</id>
           <extendedTooltip>
             <name>ВКМ_УдержанияСостояниеПросмотраРасширеннаяПодсказка</name>
-            <id>50</id>
+            <id>119</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -658,7 +869,7 @@
           </extendedTooltip>
           <contextMenu>
             <name>ВКМ_УдержанияСостояниеПросмотраКонтекстноеМеню</name>
-            <id>49</id>
+            <id>118</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>ViewStatusAddition</type>
@@ -669,10 +880,10 @@
         </viewStatusAddition>
         <searchControlAddition>
           <name>ВКМ_УдержанияУправлениеПоиском</name>
-          <id>51</id>
+          <id>114</id>
           <extendedTooltip>
             <name>ВКМ_УдержанияУправлениеПоискомРасширеннаяПодсказка</name>
-            <id>53</id>
+            <id>116</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -682,7 +893,7 @@
           </extendedTooltip>
           <contextMenu>
             <name>ВКМ_УдержанияУправлениеПоискомКонтекстноеМеню</name>
-            <id>52</id>
+            <id>115</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>SearchControlAddition</type>
@@ -693,7 +904,7 @@
         </searchControlAddition>
         <extendedTooltip>
           <name>ВКМ_УдержанияРасширеннаяПодсказка</name>
-          <id>44</id>
+          <id>110</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -703,7 +914,7 @@
         </extendedTooltip>
         <contextMenu>
           <name>ВКМ_УдержанияКонтекстноеМеню</name>
-          <id>42</id>
+          <id>109</id>
           <autoFill>true</autoFill>
         </contextMenu>
         <changeRowSet>true</changeRowSet>
@@ -719,6 +930,7 @@
         <verticalScrollBar>AutoUse</verticalScrollBar>
         <horizontalLines>true</horizontalLines>
         <verticalLines>true</verticalLines>
+        <useAlternationRowColor>true</useAlternationRowColor>
         <autoInsertNewRow>true</autoInsertNewRow>
         <searchOnInput>Auto</searchOnInput>
         <initialListView>Auto</initialListView>
@@ -736,7 +948,7 @@
       </userVisible>
       <title>
         <key>ru</key>
-        <value>ВКМ_Удержания</value>
+        <value>Удержания</value>
       </title>
       <extendedTooltip>
         <name>ГруппаВКМ_УдержанияРасширеннаяПодсказка</name>

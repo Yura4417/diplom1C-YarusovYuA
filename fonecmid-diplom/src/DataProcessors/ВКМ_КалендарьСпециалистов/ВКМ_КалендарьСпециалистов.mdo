@@ -13,7 +13,7 @@
   <defaultForm>DataProcessor.ВКМ_КалендарьСпециалистов.Form.Форма</defaultForm>
   <includeHelpInContents>true</includeHelpInContents>
   <attributes uuid="953ff806-98b3-4670-b07b-97d10fcd5e7f">
-    <name>ВКМ_ДатаНачала</name>
+    <name>ДатаНачала</name>
     <synonym>
       <key>ru</key>
       <value>Начало периода</value>
@@ -28,7 +28,7 @@
     <maxValue xsi:type="core:UndefinedValue"/>
   </attributes>
   <attributes uuid="f9d237a9-51a3-473a-9309-b5d7858d60c2">
-    <name>ВКМ_ДатаОкончания</name>
+    <name>ДатаОкончания</name>
     <synonym>
       <key>ru</key>
       <value>Окончание периода</value>

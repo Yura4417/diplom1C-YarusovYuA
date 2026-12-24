@@ -40,7 +40,7 @@
   <choiceMode>BothWays</choiceMode>
   <predefined>
     <items id="5ba23a72-6b52-4d63-9bfa-8c42fc58b3c1">
-      <name>ВКМ_Премия</name>
+      <name>Премия</name>
       <description>Премия</description>
       <code xsi:type="core:StringValue">
         <value></value>

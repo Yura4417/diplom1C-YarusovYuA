@@ -19,7 +19,7 @@
   <writeMode>RecorderSubordinate</writeMode>
   <dataLockControlMode>Managed</dataLockControlMode>
   <resources uuid="8f1bc918-938f-422b-be2c-cc96ea6ebb3b">
-    <name>ВКМ_ДнейОтпуска</name>
+    <name>ДнейОтпуска</name>
     <synonym>
       <key>ru</key>
       <value>Дней отпуска</value>
@@ -49,7 +49,7 @@
     <mainFilter>true</mainFilter>
   </dimensions>
   <dimensions uuid="1644c40b-9096-4633-8d6e-0ea8c49fef8a">
-    <name>ВКМ_Год</name>
+    <name>Год</name>
     <synonym>
       <key>ru</key>
       <value>Год</value>

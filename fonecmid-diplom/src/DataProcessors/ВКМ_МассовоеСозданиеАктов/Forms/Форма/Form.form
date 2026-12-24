@@ -46,7 +46,7 @@
   </items>
   <items xsi:type="form:Table">
     <name>ВКМ_Договоры</name>
-    <id>4</id>
+    <id>36</id>
     <title>
       <key>ru</key>
       <value>Договоры</value>
@@ -57,15 +57,15 @@
       <common>true</common>
     </userVisible>
     <dataPath xsi:type="form:DataPath">
-      <segments>Объект.ВКМ_Договоры</segments>
+      <segments>Объект.Договоры</segments>
     </dataPath>
     <titleLocation>None</titleLocation>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ДоговорыНомерСтроки</name>
-      <id>17</id>
+      <name>ВКМ_ДоговорыВКМ_Договоры</name>
+      <id>49</id>
       <title>
         <key>ru</key>
-        <value>№</value>
+        <value>Договоры</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>
@@ -73,11 +73,11 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_Договоры.LineNumber</segments>
+        <segments>Объект.Договоры.LineNumber</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ВКМ_ДоговорыНомерСтрокиРасширеннаяПодсказка</name>
-        <id>19</id>
+        <name>ВКМ_ДоговорыВКМ_ДоговорыРасширеннаяПодсказка</name>
+        <id>51</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -86,8 +86,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ДоговорыНомерСтрокиКонтекстноеМеню</name>
-        <id>18</id>
+        <name>ВКМ_ДоговорыВКМ_ДоговорыКонтекстноеМеню</name>
+        <id>50</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -105,11 +105,11 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ДоговорыДоговор</name>
-      <id>20</id>
+      <name>ВКМ_ДоговорыВКМ_Договоры1</name>
+      <id>52</id>
       <title>
         <key>ru</key>
-        <value>Договор</value>
+        <value>Договоры</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>
@@ -117,11 +117,11 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_Договоры.ВКМ_Договор</segments>
+        <segments>Объект.Договоры.Договор</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ВКМ_ДоговорыДоговорРасширеннаяПодсказка</name>
-        <id>22</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры1РасширеннаяПодсказка</name>
+        <id>54</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -130,8 +130,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ДоговорыДоговорКонтекстноеМеню</name>
-        <id>21</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры1КонтекстноеМеню</name>
+        <id>53</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -149,11 +149,11 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ДоговорыКонтрагент</name>
-      <id>23</id>
+      <name>ВКМ_ДоговорыВКМ_Договоры2</name>
+      <id>55</id>
       <title>
         <key>ru</key>
-        <value>Контрагент</value>
+        <value>Договоры</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>
@@ -161,11 +161,11 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_Договоры.ВКМ_Контрагент</segments>
+        <segments>Объект.Договоры.Контрагент</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ВКМ_ДоговорыКонтрагентРасширеннаяПодсказка</name>
-        <id>25</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры2РасширеннаяПодсказка</name>
+        <id>57</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -174,8 +174,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ДоговорыКонтрагентКонтекстноеМеню</name>
-        <id>24</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры2КонтекстноеМеню</name>
+        <id>56</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -193,11 +193,11 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ДоговорыРеализация</name>
-      <id>26</id>
+      <name>ВКМ_ДоговорыВКМ_Договоры3</name>
+      <id>58</id>
       <title>
         <key>ru</key>
-        <value>Реализация</value>
+        <value>Договоры</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>
@@ -205,11 +205,11 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_Договоры.ВКМ_Реализация</segments>
+        <segments>Объект.Договоры.Реализация</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ВКМ_ДоговорыРеализацияРасширеннаяПодсказка</name>
-        <id>28</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры3РасширеннаяПодсказка</name>
+        <id>60</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -218,8 +218,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ДоговорыРеализацияКонтекстноеМеню</name>
-        <id>27</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры3КонтекстноеМеню</name>
+        <id>59</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -237,11 +237,11 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ДоговорыКомментарий</name>
-      <id>29</id>
+      <name>ВКМ_ДоговорыВКМ_Договоры4</name>
+      <id>61</id>
       <title>
         <key>ru</key>
-        <value>Комментарий</value>
+        <value>Договоры</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>
@@ -249,11 +249,11 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_Договоры.ВКМ_Комментарий</segments>
+        <segments>Объект.Договоры.Комментарий</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ВКМ_ДоговорыКомментарийРасширеннаяПодсказка</name>
-        <id>31</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры4РасширеннаяПодсказка</name>
+        <id>63</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -262,8 +262,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ДоговорыКомментарийКонтекстноеМеню</name>
-        <id>30</id>
+        <name>ВКМ_ДоговорыВКМ_Договоры4КонтекстноеМеню</name>
+        <id>62</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -282,16 +282,16 @@
     </items>
     <autoCommandBar>
       <name>ВКМ_ДоговорыКоманднаяПанель</name>
-      <id>5</id>
+      <id>37</id>
       <horizontalAlign>Left</horizontalAlign>
       <autoFill>true</autoFill>
     </autoCommandBar>
     <searchStringAddition>
       <name>ВКМ_ДоговорыСтрокаПоиска</name>
-      <id>8</id>
+      <id>40</id>
       <extendedTooltip>
         <name>ВКМ_ДоговорыСтрокаПоискаРасширеннаяПодсказка</name>
-        <id>10</id>
+        <id>42</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -301,7 +301,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ВКМ_ДоговорыСтрокаПоискаКонтекстноеМеню</name>
-        <id>9</id>
+        <id>41</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <source>ВКМ_Договоры</source>
@@ -311,10 +311,10 @@
     </searchStringAddition>
     <viewStatusAddition>
       <name>ВКМ_ДоговорыСостояниеПросмотра</name>
-      <id>14</id>
+      <id>46</id>
       <extendedTooltip>
         <name>ВКМ_ДоговорыСостояниеПросмотраРасширеннаяПодсказка</name>
-        <id>16</id>
+        <id>48</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -324,7 +324,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ВКМ_ДоговорыСостояниеПросмотраКонтекстноеМеню</name>
-        <id>15</id>
+        <id>47</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>ViewStatusAddition</type>
@@ -335,10 +335,10 @@
     </viewStatusAddition>
     <searchControlAddition>
       <name>ВКМ_ДоговорыУправлениеПоиском</name>
-      <id>11</id>
+      <id>43</id>
       <extendedTooltip>
         <name>ВКМ_ДоговорыУправлениеПоискомРасширеннаяПодсказка</name>
-        <id>13</id>
+        <id>45</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -348,7 +348,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ВКМ_ДоговорыУправлениеПоискомКонтекстноеМеню</name>
-        <id>12</id>
+        <id>44</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>SearchControlAddition</type>
@@ -359,7 +359,7 @@
     </searchControlAddition>
     <extendedTooltip>
       <name>ВКМ_ДоговорыРасширеннаяПодсказка</name>
-      <id>7</id>
+      <id>39</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -369,7 +369,7 @@
     </extendedTooltip>
     <contextMenu>
       <name>ВКМ_ДоговорыКонтекстноеМеню</name>
-      <id>6</id>
+      <id>38</id>
       <autoFill>true</autoFill>
     </contextMenu>
     <changeRowSet>true</changeRowSet>

@@ -31,11 +31,12 @@
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <defaultObjectForm>Document.ВКМ_ГрафикОтпусков.Form.ФормаДокумента</defaultObjectForm>
+  <realTimePosting>Deny</realTimePosting>
   <registerRecords>InformationRegister.ВКМ_ПлановыеОтпуска</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="9a5b3723-7918-4580-861b-fdff75bf0dac">
-    <name>ВКМ_Год</name>
+    <name>Год</name>
     <synonym>
       <key>ru</key>
       <value>Год</value>
@@ -82,7 +83,7 @@
       <objectType typeId="6b6f467f-cfce-48df-bf63-374a4c1bf183" valueTypeId="cfb0db37-c0a9-4a75-b8a0-4fef662a665b"/>
       <rowType typeId="7c916c56-d47e-4195-b525-fe89d2a68d29" valueTypeId="56c04e8f-2d4b-4e02-82e4-2039bf671c1f"/>
     </producedTypes>
-    <name>ВКМ_ОтпускаСотрудников</name>
+    <name>ОтпускаСотрудников</name>
     <synonym>
       <key>ru</key>
       <value>Отпуска сотрудников</value>
@@ -136,7 +137,7 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="51cde6f1-3029-4f9f-b25a-21c531df9860">
-      <name>ВКМ_ДнейОтпуска</name>
+      <name>ДнейОтпуска</name>
       <synonym>
         <key>ru</key>
         <value>Дней отпуска</value>
@@ -153,7 +154,7 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="87b1cbf9-75e5-48fc-a40b-9498ea085a49">
-      <name>ВКМ_ИтогоДней</name>
+      <name>ИтогоДней</name>
       <synonym>
         <key>ru</key>
         <value>Итого дней у сотрудника</value>

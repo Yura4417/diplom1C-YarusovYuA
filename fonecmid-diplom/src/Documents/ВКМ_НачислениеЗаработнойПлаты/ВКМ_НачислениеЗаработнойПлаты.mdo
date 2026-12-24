@@ -63,7 +63,7 @@
       <objectType typeId="e103f73e-d666-41ab-9bf8-87d36df5446c" valueTypeId="82a3fe0f-1ed7-4ad4-87dd-c9f34bb65caf"/>
       <rowType typeId="c654e167-f0d7-437e-8798-79da1691d423" valueTypeId="4da6880f-0187-4d2b-bc7f-e5e33318fc8c"/>
     </producedTypes>
-    <name>ВКМ_Начисления</name>
+    <name>Начисления</name>
     <synonym>
       <key>ru</key>
       <value>Начисления</value>
@@ -115,8 +115,8 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
-    <attributes uuid="ec2b0b45-4684-4c4f-9629-f989dcee0c82">
-      <name>ВКМ_ПериодДействияНачало</name>
+    <attributes uuid="1d885339-27c8-49eb-b950-a183328cc010">
+      <name>ПериодДействияНачало</name>
       <synonym>
         <key>ru</key>
         <value>Период действия с</value>
@@ -130,8 +130,8 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
-    <attributes uuid="4f882a55-0f03-407b-8a25-57d1b2b3e532">
-      <name>ВКМ_ПериодДействияКонец</name>
+    <attributes uuid="2e604746-e3ba-4c12-81ba-5ffef556ff63">
+      <name>ПериодДействияКонец</name>
       <synonym>
         <key>ru</key>
         <value>Период действия по</value>
@@ -145,8 +145,8 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
-    <attributes uuid="4549ed02-6e53-4fb6-bd39-607361880517">
-      <name>ВКМ_БазовыйПериодНачало</name>
+    <attributes uuid="a402792f-1b9c-4ea9-9025-2b31dcb0a254">
+      <name>БазовыйПериодНачало</name>
       <synonym>
         <key>ru</key>
         <value>Базовый период с</value>
@@ -160,8 +160,8 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
-    <attributes uuid="c09ae03b-2672-4fbe-bb81-311e3aaf49d6">
-      <name>ВКМ_БазовыйПериодКонец</name>
+    <attributes uuid="5b383515-629a-4ded-95ec-fdeb06b6b68b">
+      <name>БазовыйПериодКонец</name>
       <synonym>
         <key>ru</key>
         <value>Базовый период по</value>
@@ -181,7 +181,7 @@
       <objectType typeId="956e7bf6-ce4f-46ec-ab3b-f9d05f4a90bd" valueTypeId="0958d6e3-76d0-482b-8cdc-8274c3a3dea0"/>
       <rowType typeId="770635fb-4870-4e90-8592-9049629117f1" valueTypeId="70930228-6ba8-474d-bf2f-ea9f78ee5ebe"/>
     </producedTypes>
-    <name>ВКМ_Удержания</name>
+    <name>Удержания</name>
     <synonym>
       <key>ru</key>
       <value>Удержания</value>

@@ -91,55 +91,6 @@
     </extInfo>
   </items>
   <items xsi:type="form:FormField">
-    <name>ВКМ_Год</name>
-    <id>7</id>
-    <visible>true</visible>
-    <enabled>true</enabled>
-    <userVisible>
-      <common>true</common>
-    </userVisible>
-    <dataPath xsi:type="form:DataPath">
-      <segments>Объект.ВКМ_Год</segments>
-    </dataPath>
-    <extendedTooltip>
-      <name>ВКМ_ГодРасширеннаяПодсказка</name>
-      <id>9</id>
-      <type>Label</type>
-      <autoMaxWidth>true</autoMaxWidth>
-      <autoMaxHeight>true</autoMaxHeight>
-      <extInfo xsi:type="form:LabelDecorationExtInfo">
-        <horizontalAlign>Left</horizontalAlign>
-      </extInfo>
-    </extendedTooltip>
-    <contextMenu>
-      <name>ВКМ_ГодКонтекстноеМеню</name>
-      <id>8</id>
-      <autoFill>true</autoFill>
-    </contextMenu>
-    <type>InputField</type>
-    <editMode>EnterOnInput</editMode>
-    <showInHeader>true</showInHeader>
-    <headerHorizontalAlign>Left</headerHorizontalAlign>
-    <showInFooter>true</showInFooter>
-    <extInfo xsi:type="form:InputFieldExtInfo">
-      <autoMaxWidth>true</autoMaxWidth>
-      <autoMaxHeight>true</autoMaxHeight>
-      <wrap>true</wrap>
-      <extendedEditMultipleValues>true</extendedEditMultipleValues>
-      <format>
-        <key>ru</key>
-        <value>ДФ=гггг</value>
-      </format>
-      <editFormat>
-        <key>ru</key>
-        <value>ДФ=гггг</value>
-      </editFormat>
-      <chooseType>true</chooseType>
-      <typeDomainEnabled>true</typeDomainEnabled>
-      <textEdit>true</textEdit>
-    </extInfo>
-  </items>
-  <items xsi:type="form:FormField">
     <name>Комментарий</name>
     <id>10</id>
     <visible>true</visible>
@@ -180,32 +131,84 @@
       <textEdit>true</textEdit>
     </extInfo>
   </items>
-  <items xsi:type="form:Table">
-    <name>ВКМ_ОтпускаСотрудников</name>
-    <id>13</id>
+  <items xsi:type="form:FormField">
+    <name>ВКМ_Год</name>
+    <id>43</id>
+    <title>
+      <key>ru</key>
+      <value>Год</value>
+    </title>
     <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
       <common>true</common>
     </userVisible>
     <dataPath xsi:type="form:DataPath">
-      <segments>Объект.ВКМ_ОтпускаСотрудников</segments>
+      <segments>Объект.Год</segments>
+    </dataPath>
+    <extendedTooltip>
+      <name>ВКМ_ГодРасширеннаяПодсказка</name>
+      <id>45</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <contextMenu>
+      <name>ВКМ_ГодКонтекстноеМеню</name>
+      <id>44</id>
+      <autoFill>true</autoFill>
+    </contextMenu>
+    <type>InputField</type>
+    <editMode>Enter</editMode>
+    <showInHeader>true</showInHeader>
+    <headerHorizontalAlign>Left</headerHorizontalAlign>
+    <showInFooter>true</showInFooter>
+    <extInfo xsi:type="form:InputFieldExtInfo">
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <wrap>true</wrap>
+      <chooseType>true</chooseType>
+      <typeDomainEnabled>true</typeDomainEnabled>
+      <textEdit>true</textEdit>
+    </extInfo>
+  </items>
+  <items xsi:type="form:Table">
+    <name>ВКМ_ОтпускаСотрудников</name>
+    <id>46</id>
+    <title>
+      <key>ru</key>
+      <value>Отпуска сотрудников</value>
+    </title>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <dataPath xsi:type="form:DataPath">
+      <segments>Объект.ОтпускаСотрудников</segments>
     </dataPath>
     <titleLocation>None</titleLocation>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ОтпускаСотрудниковНомерСтроки</name>
-      <id>26</id>
+      <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников</name>
+      <id>59</id>
+      <title>
+        <key>ru</key>
+        <value>№</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_ОтпускаСотрудников.LineNumber</segments>
+        <segments>Объект.ОтпускаСотрудников.LineNumber</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ВКМ_ОтпускаСотрудниковНомерСтрокиРасширеннаяПодсказка</name>
-        <id>28</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудниковРасширеннаяПодсказка</name>
+        <id>61</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -214,44 +217,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ОтпускаСотрудниковНомерСтрокиКонтекстноеМеню</name>
-        <id>27</id>
-        <autoFill>true</autoFill>
-      </contextMenu>
-      <type>LabelField</type>
-      <editMode>EnterOnInput</editMode>
-      <showInHeader>true</showInHeader>
-      <headerHorizontalAlign>Left</headerHorizontalAlign>
-      <showInFooter>true</showInFooter>
-      <extInfo xsi:type="form:LabelFieldExtInfo">
-        <autoMaxWidth>true</autoMaxWidth>
-        <autoMaxHeight>true</autoMaxHeight>
-      </extInfo>
-    </items>
-    <items xsi:type="form:FormField">
-      <name>ВКМ_ОтпускаСотрудниковСотрудник</name>
-      <id>29</id>
-      <visible>true</visible>
-      <enabled>true</enabled>
-      <userVisible>
-        <common>true</common>
-      </userVisible>
-      <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_ОтпускаСотрудников.Сотрудник</segments>
-      </dataPath>
-      <extendedTooltip>
-        <name>ВКМ_ОтпускаСотрудниковСотрудникРасширеннаяПодсказка</name>
-        <id>31</id>
-        <type>Label</type>
-        <autoMaxWidth>true</autoMaxWidth>
-        <autoMaxHeight>true</autoMaxHeight>
-        <extInfo xsi:type="form:LabelDecorationExtInfo">
-          <horizontalAlign>Left</horizontalAlign>
-        </extInfo>
-      </extendedTooltip>
-      <contextMenu>
-        <name>ВКМ_ОтпускаСотрудниковСотрудникКонтекстноеМеню</name>
-        <id>30</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудниковКонтекстноеМеню</name>
+        <id>60</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -263,30 +230,77 @@
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
         <wrap>true</wrap>
-        <extendedEditMultipleValues>true</extendedEditMultipleValues>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ОтпускаСотрудниковДатаНачала</name>
-      <id>32</id>
+      <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников1</name>
+      <id>62</id>
+      <title>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_ОтпускаСотрудников.ДатаНачала</segments>
+        <segments>Объект.ОтпускаСотрудников.Сотрудник</segments>
+      </dataPath>
+      <extendedTooltip>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников1РасширеннаяПодсказка</name>
+        <id>64</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников1КонтекстноеМеню</name>
+        <id>63</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
+      <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников2</name>
+      <id>65</id>
+      <title>
+        <key>ru</key>
+        <value>Дата начала</value>
+      </title>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.ОтпускаСотрудников.ДатаНачала</segments>
       </dataPath>
       <handlers>
         <event>OnChange</event>
         <name>ВКМ_ДатаНачалаПриИзменении</name>
       </handlers>
       <extendedTooltip>
-        <name>ВКМ_ОтпускаСотрудниковДатаНачалаРасширеннаяПодсказка</name>
-        <id>34</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников2РасширеннаяПодсказка</name>
+        <id>67</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -295,8 +309,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ОтпускаСотрудниковДатаНачалаКонтекстноеМеню</name>
-        <id>33</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников2КонтекстноеМеню</name>
+        <id>66</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -308,30 +322,33 @@
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
         <wrap>true</wrap>
-        <extendedEditMultipleValues>true</extendedEditMultipleValues>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ОтпускаСотрудниковДатаОкончания</name>
-      <id>35</id>
+      <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников3</name>
+      <id>68</id>
+      <title>
+        <key>ru</key>
+        <value>Дата окончания</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_ОтпускаСотрудников.ДатаОкончания</segments>
+        <segments>Объект.ОтпускаСотрудников.ДатаОкончания</segments>
       </dataPath>
       <handlers>
         <event>OnChange</event>
         <name>ВКМ_ДатаОкончанияПриИзменении</name>
       </handlers>
       <extendedTooltip>
-        <name>ВКМ_ОтпускаСотрудниковДатаОкончанияРасширеннаяПодсказка</name>
-        <id>37</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников3РасширеннаяПодсказка</name>
+        <id>70</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -340,8 +357,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ОтпускаСотрудниковДатаОкончанияКонтекстноеМеню</name>
-        <id>36</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников3КонтекстноеМеню</name>
+        <id>69</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -353,26 +370,29 @@
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
         <wrap>true</wrap>
-        <extendedEditMultipleValues>true</extendedEditMultipleValues>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>ВКМ_ОтпускаСотрудниковВКМ_ДнейОтпуска</name>
-      <id>38</id>
+      <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников4</name>
+      <id>71</id>
+      <title>
+        <key>ru</key>
+        <value>Дней отпуска</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ВКМ_ОтпускаСотрудников.ВКМ_ДнейОтпуска</segments>
+        <segments>Объект.ОтпускаСотрудников.ДнейОтпуска</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудниковВКМ_ДнейОтпускаРасширеннаяПодсказка</name>
-        <id>40</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников4РасширеннаяПодсказка</name>
+        <id>73</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -381,8 +401,52 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудниковВКМ_ДнейОтпускаКонтекстноеМеню</name>
-        <id>39</id>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников4КонтекстноеМеню</name>
+        <id>72</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
+      <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников5</name>
+      <id>74</id>
+      <title>
+        <key>ru</key>
+        <value>Итого дней</value>
+      </title>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.ОтпускаСотрудников.ИтогоДней</segments>
+      </dataPath>
+      <extendedTooltip>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников5РасширеннаяПодсказка</name>
+        <id>76</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ВКМ_ОтпускаСотрудниковВКМ_ОтпускаСотрудников5КонтекстноеМеню</name>
+        <id>75</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -401,7 +465,7 @@
     </items>
     <autoCommandBar>
       <name>ВКМ_ОтпускаСотрудниковКоманднаяПанель</name>
-      <id>15</id>
+      <id>47</id>
       <horizontalAlign>Left</horizontalAlign>
       <autoFill>true</autoFill>
     </autoCommandBar>
@@ -411,10 +475,10 @@
     </handlers>
     <searchStringAddition>
       <name>ВКМ_ОтпускаСотрудниковСтрокаПоиска</name>
-      <id>17</id>
+      <id>50</id>
       <extendedTooltip>
         <name>ВКМ_ОтпускаСотрудниковСтрокаПоискаРасширеннаяПодсказка</name>
-        <id>19</id>
+        <id>52</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -424,7 +488,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ВКМ_ОтпускаСотрудниковСтрокаПоискаКонтекстноеМеню</name>
-        <id>18</id>
+        <id>51</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <source>ВКМ_ОтпускаСотрудников</source>
@@ -434,10 +498,10 @@
     </searchStringAddition>
     <viewStatusAddition>
       <name>ВКМ_ОтпускаСотрудниковСостояниеПросмотра</name>
-      <id>20</id>
+      <id>56</id>
       <extendedTooltip>
         <name>ВКМ_ОтпускаСотрудниковСостояниеПросмотраРасширеннаяПодсказка</name>
-        <id>22</id>
+        <id>58</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -447,7 +511,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ВКМ_ОтпускаСотрудниковСостояниеПросмотраКонтекстноеМеню</name>
-        <id>21</id>
+        <id>57</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>ViewStatusAddition</type>
@@ -458,10 +522,10 @@
     </viewStatusAddition>
     <searchControlAddition>
       <name>ВКМ_ОтпускаСотрудниковУправлениеПоиском</name>
-      <id>23</id>
+      <id>53</id>
       <extendedTooltip>
         <name>ВКМ_ОтпускаСотрудниковУправлениеПоискомРасширеннаяПодсказка</name>
-        <id>25</id>
+        <id>55</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -471,7 +535,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ВКМ_ОтпускаСотрудниковУправлениеПоискомКонтекстноеМеню</name>
-        <id>24</id>
+        <id>54</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>SearchControlAddition</type>
@@ -482,7 +546,7 @@
     </searchControlAddition>
     <extendedTooltip>
       <name>ВКМ_ОтпускаСотрудниковРасширеннаяПодсказка</name>
-      <id>16</id>
+      <id>49</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -492,7 +556,7 @@
     </extendedTooltip>
     <contextMenu>
       <name>ВКМ_ОтпускаСотрудниковКонтекстноеМеню</name>
-      <id>14</id>
+      <id>48</id>
       <autoFill>true</autoFill>
     </contextMenu>
     <changeRowSet>true</changeRowSet>
@@ -508,6 +572,7 @@
     <verticalScrollBar>AutoUse</verticalScrollBar>
     <horizontalLines>true</horizontalLines>
     <verticalLines>true</verticalLines>
+    <useAlternationRowColor>true</useAlternationRowColor>
     <autoInsertNewRow>true</autoInsertNewRow>
     <searchOnInput>Auto</searchOnInput>
     <initialListView>Auto</initialListView>

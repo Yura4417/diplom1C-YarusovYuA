@@ -51,7 +51,7 @@
       <managerType typeId="a7ecb0bc-1530-4de0-a894-b6984acddbb5" valueTypeId="0c7ca3da-e4c4-4e95-a6d6-b35316abec0a"/>
       <recordSetType typeId="0d773a1d-7c49-4381-9825-ebd91286ca18" valueTypeId="8c7a51ec-d805-4a31-ae2a-9b305acad7de"/>
     </producedTypes>
-    <name>ВКМ_Перерасчет</name>
+    <name>Перерасчет</name>
     <synonym>
       <key>ru</key>
       <value>Перерасчет</value>

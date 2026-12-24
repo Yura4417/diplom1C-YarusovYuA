@@ -37,7 +37,7 @@
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
   <attributes uuid="7ccd6dd3-d79b-408e-a937-d56a7c92f06d">
-    <name>ВКМ_Должность</name>
+    <name>Должность</name>
     <synonym>
       <key>ru</key>
       <value>Должность</value>

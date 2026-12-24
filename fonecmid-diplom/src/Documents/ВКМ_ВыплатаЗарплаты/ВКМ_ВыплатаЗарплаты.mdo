@@ -59,7 +59,7 @@
       <objectType typeId="144c7c7a-02cc-4ea1-8dc0-345a10ab787b" valueTypeId="8afe9647-cbd1-4389-a53c-c1b168af5884"/>
       <rowType typeId="bdec30db-9db7-431f-a27d-aa59cec77416" valueTypeId="efca6150-5830-4c5c-b9d7-168e458122b5"/>
     </producedTypes>
-    <name>ВКМ_Выплаты</name>
+    <name>Выплаты</name>
     <synonym>
       <key>ru</key>
       <value>Выплаты</value>

@@ -29,7 +29,7 @@
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
   <attributes uuid="c2db6481-41ed-4cdf-b753-8d35baffc2d4">
-    <name>ВКМ_ТекстСообщения</name>
+    <name>ТекстСообщения</name>
     <synonym>
       <key>ru</key>
       <value>Текст сообщения</value>
@@ -46,7 +46,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="06efdde4-1240-4d71-a211-5b398972c38d">
-    <name>ВКМ_ДатаСоздания</name>
+    <name>ДатаСоздания</name>
     <synonym>
       <key>ru</key>
       <value>Дата создания</value>

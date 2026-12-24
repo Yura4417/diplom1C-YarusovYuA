@@ -37,7 +37,7 @@
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="87fa4a37-dde1-4b3f-a25a-bda76cc86402">
-    <name>ВКМ_Клиент</name>
+    <name>Клиент</name>
     <synonym>
       <key>ru</key>
       <value>Клиент</value>
@@ -52,7 +52,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="3eff8459-6a39-4c9a-9f5f-a609668eeeb5">
-    <name>ВКМ_Договор</name>
+    <name>Договор</name>
     <synonym>
       <key>ru</key>
       <value>Договор</value>
@@ -67,7 +67,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="fa204bbb-0248-476f-bf13-f043ed8eb8a5">
-    <name>ВКМ_Специалист</name>
+    <name>Специалист</name>
     <synonym>
       <key>ru</key>
       <value>Специалист</value>
@@ -82,7 +82,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="1f491d42-d35f-49f0-ae54-295159c8e642">
-    <name>ВКМ_ДатаПроведенияРабот</name>
+    <name>ДатаПроведенияРабот</name>
     <synonym>
       <key>ru</key>
       <value>Дата проведения работ</value>
@@ -100,7 +100,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="ab458837-1782-41dd-a40a-892ccadfbc42">
-    <name>ВКМ_ВремяНачалаРабот</name>
+    <name>ВремяНачалаРабот</name>
     <synonym>
       <key>ru</key>
       <value>Время начала работ (план)</value>
@@ -118,7 +118,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="3e18e0c5-e322-413f-98ef-e52ddbd5f357">
-    <name>ВКМ_ВремяОкончанияРабот</name>
+    <name>ВремяОкончанияРабот</name>
     <synonym>
       <key>ru</key>
       <value>Время окончания работ (план)</value>
@@ -136,7 +136,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="7c659f22-c12e-4bb5-872d-fcdcb6bab6d4">
-    <name>ВКМ_ОписаниеПроблемы</name>
+    <name>ОписаниеПроблемы</name>
     <synonym>
       <key>ru</key>
       <value>Описание проблемы</value>
@@ -189,13 +189,13 @@
       <objectType typeId="afbf7218-a675-43ee-9b24-d07c6104d0c3" valueTypeId="afc16ac5-7074-43ab-b831-c5d885f4fdc1"/>
       <rowType typeId="f529ecd3-0943-418a-b59c-c610907f8e1b" valueTypeId="594d8e65-f139-4764-89fa-3624c766d86d"/>
     </producedTypes>
-    <name>ВКМ_ВыполненныеРаботы</name>
+    <name>ВыполненныеРаботы</name>
     <synonym>
       <key>ru</key>
       <value>Выполненные работы</value>
     </synonym>
     <attributes uuid="c9ea304e-0c79-4fb6-824d-8dc674de17c8">
-      <name>ВКМ_ОписаниеРабот</name>
+      <name>ОписаниеРабот</name>
       <synonym>
         <key>ru</key>
         <value>Описание работ</value>
@@ -212,7 +212,7 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="76a2f645-7b6f-4e14-9db0-7e789abaefb4">
-      <name>ВКМ_ФактическиПотраченоЧасов</name>
+      <name>ФактическиПотраченоЧасов</name>
       <synonym>
         <key>ru</key>
         <value>Фактически потрачено часов</value>
@@ -230,7 +230,7 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="a3ad663c-adf2-42eb-b24c-1dd138e1c811">
-      <name>ВКМ_ЧасыКОплатеКлиенту</name>
+      <name>ЧасыКОплатеКлиенту</name>
       <synonym>
         <key>ru</key>
         <value>Часы к оплате клиенту</value>

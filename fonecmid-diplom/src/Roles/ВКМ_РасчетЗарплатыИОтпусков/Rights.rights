@@ -101,6 +101,13 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ВКМ_ПлановыеОтпуска</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ВКМ_ОбслуживаниеКлиента</name>
 		<right>
 			<name>Read</name>
@@ -201,6 +208,13 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ВКМ_ФактическиеОтпуска</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ВКМ_ГрафикОтпусков</name>
 		<right>
 			<name>Read</name>
@@ -228,6 +242,13 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ВКМ_ГрафикРаботы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления</name>
 		<right>
 			<name>Read</name>
@@ -249,27 +270,6 @@
 		</right>
 		<right>
 			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ВКМ_ПлановыеОтпуска</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ВКМ_ФактическиеОтпуска</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ВКМ_ГрафикРаботы</name>
-		<right>
-			<name>Read</name>
 			<value>true</value>
 		</right>
 	</object>

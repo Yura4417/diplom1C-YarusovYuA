@@ -40,7 +40,7 @@
   <choiceMode>BothWays</choiceMode>
   <predefined>
     <items id="2c88d142-dfd4-44cc-8baf-247b658d5fb5">
-      <name>ВКМ_НДФЛ</name>
+      <name>НДФЛ</name>
       <description>НДФЛ</description>
       <code xsi:type="core:StringValue">
         <value></value>

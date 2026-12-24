@@ -18,7 +18,7 @@
   <dataLockControlMode>Managed</dataLockControlMode>
   <enableTotalsSplitting>true</enableTotalsSplitting>
   <resources uuid="a5d375f0-447b-49ae-94ef-1f6a51ef2809">
-    <name>ВКМ_КоличествоЧасов</name>
+    <name>КоличествоЧасов</name>
     <synonym>
       <key>ru</key>
       <value>Количество часов</value>
@@ -35,7 +35,7 @@
     <fullTextSearch>Use</fullTextSearch>
   </resources>
   <resources uuid="ebbf42c6-7c28-4431-94d4-73d165efc49e">
-    <name>ВКМ_СуммаКОплате</name>
+    <name>СуммаКОплате</name>
     <synonym>
       <key>ru</key>
       <value>Сумма к оплате</value>
@@ -52,7 +52,7 @@
     <fullTextSearch>Use</fullTextSearch>
   </resources>
   <dimensions uuid="871c3319-4149-4c78-b914-cf2a230bd180">
-    <name>ВКМ_Клиент</name>
+    <name>Клиент</name>
     <synonym>
       <key>ru</key>
       <value>Клиент</value>
@@ -66,7 +66,7 @@
     <useInTotals>true</useInTotals>
   </dimensions>
   <dimensions uuid="5fca9ed1-6f33-4879-a544-390c93d9708c">
-    <name>ВКМ_Договор</name>
+    <name>Договор</name>
     <synonym>
       <key>ru</key>
       <value>Договор</value>

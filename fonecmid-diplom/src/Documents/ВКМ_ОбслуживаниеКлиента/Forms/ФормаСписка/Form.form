@@ -122,18 +122,22 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ВКМ_Клиент</name>
-      <id>22</id>
+      <id>37</id>
+      <title>
+        <key>ru</key>
+        <value>Клиент</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Список.ВКМ_Клиент</segments>
+        <segments>Список.Клиент</segments>
       </dataPath>
       <extendedTooltip>
         <name>СписокВКМ_КлиентРасширеннаяПодсказка</name>
-        <id>24</id>
+        <id>39</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -143,7 +147,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>СписокВКМ_КлиентКонтекстноеМеню</name>
-        <id>23</id>
+        <id>38</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
@@ -158,18 +162,22 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ВКМ_Договор</name>
-      <id>25</id>
+      <id>40</id>
+      <title>
+        <key>ru</key>
+        <value>Договор</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Список.ВКМ_Договор</segments>
+        <segments>Список.Договор</segments>
       </dataPath>
       <extendedTooltip>
         <name>СписокВКМ_ДоговорРасширеннаяПодсказка</name>
-        <id>27</id>
+        <id>42</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -179,7 +187,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>СписокВКМ_ДоговорКонтекстноеМеню</name>
-        <id>26</id>
+        <id>41</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
@@ -194,18 +202,22 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ВКМ_Специалист</name>
-      <id>28</id>
+      <id>43</id>
+      <title>
+        <key>ru</key>
+        <value>Специалист</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Список.ВКМ_Специалист</segments>
+        <segments>Список.Специалист</segments>
       </dataPath>
       <extendedTooltip>
         <name>СписокВКМ_СпециалистРасширеннаяПодсказка</name>
-        <id>30</id>
+        <id>45</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -215,7 +227,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>СписокВКМ_СпециалистКонтекстноеМеню</name>
-        <id>29</id>
+        <id>44</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
@@ -230,18 +242,22 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ВКМ_ДатаПроведенияРабот</name>
-      <id>31</id>
+      <id>46</id>
+      <title>
+        <key>ru</key>
+        <value>Дата проведения работ</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Список.ВКМ_ДатаПроведенияРабот</segments>
+        <segments>Список.ДатаПроведенияРабот</segments>
       </dataPath>
       <extendedTooltip>
         <name>СписокВКМ_ДатаПроведенияРаботРасширеннаяПодсказка</name>
-        <id>33</id>
+        <id>48</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -251,7 +267,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>СписокВКМ_ДатаПроведенияРаботКонтекстноеМеню</name>
-        <id>32</id>
+        <id>47</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>

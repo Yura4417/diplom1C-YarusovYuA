@@ -61,7 +61,7 @@
       <objectType typeId="1befc0b6-2630-4e40-80aa-a760ec3123ce" valueTypeId="4e89dafb-3dff-4b8a-ab52-5fac8c7ac25e"/>
       <rowType typeId="37288a85-26cb-471e-8c10-733b4d35f4e2" valueTypeId="264bb531-47f9-434b-ba70-b16c6a423de2"/>
     </producedTypes>
-    <name>ВКМ_СписокСотрудников</name>
+    <name>СписокСотрудников</name>
     <synonym>
       <key>ru</key>
       <value>Список сотрудников</value>

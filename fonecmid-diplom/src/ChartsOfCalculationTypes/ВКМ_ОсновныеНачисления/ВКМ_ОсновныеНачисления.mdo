@@ -43,26 +43,26 @@
   <actionPeriodUse>true</actionPeriodUse>
   <predefined>
     <items id="87bab051-d577-46d8-bb7d-345078618832">
-      <name>ВКМ_Оклад</name>
+      <name>Оклад</name>
       <description>Оклад</description>
       <code xsi:type="core:StringValue">
         <value></value>
       </code>
     </items>
     <items id="190a76bc-0ade-4013-a886-21464de1f6b0">
-      <name>ВКМ_Отпускные</name>
+      <name>Отпускные</name>
       <description>Отпускные</description>
       <code xsi:type="core:StringValue">
         <value></value>
       </code>
-      <displaced>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_Оклад</displaced>
-      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_Оклад</base>
-      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_ПроцентОтРабот</base>
-      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_Оклад</leading>
-      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ВКМ_ПроцентОтРабот</leading>
+      <displaced>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</displaced>
+      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</base>
+      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ПроцентОтРабот</base>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</leading>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ПроцентОтРабот</leading>
     </items>
     <items id="9749a921-f4c7-424d-894f-b39c1466acc5">
-      <name>ВКМ_ПроцентОтРабот</name>
+      <name>ПроцентОтРабот</name>
       <description>Процент от работ</description>
       <code xsi:type="core:StringValue">
         <value></value>

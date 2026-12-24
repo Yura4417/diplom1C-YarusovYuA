@@ -4,14 +4,14 @@
 		<selection/>
 		<filter>
 			<item xsi:type="FilterItemComparison">
-				<left xsi:type="dcscor:Field">Объект.ВКМ_ОтпускаСотрудников.ВКМ_ИтогоДней</left>
+				<left xsi:type="dcscor:Field">Объект.ОтпускаСотрудников.ИтогоДней</left>
 				<comparisonType>Greater</comparisonType>
 				<right xsi:type="xs:decimal">28</right>
 			</item>
 		</filter>
 		<appearance>
-			<dcscor:item xsi:type="SettingsParameterValue">
-				<dcscor:parameter>ЦветФона</dcscor:parameter>
+			<dcscor:item>
+				<dcscor:parameter>BackColor</dcscor:parameter>
 				<dcscor:value xsi:type="v8ui:Color">#FFCCCC</dcscor:value>
 			</dcscor:item>
 		</appearance>

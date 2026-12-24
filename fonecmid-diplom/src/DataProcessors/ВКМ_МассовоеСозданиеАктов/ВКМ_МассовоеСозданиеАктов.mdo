@@ -31,13 +31,13 @@
       <objectType typeId="18c200c9-fd2b-4e36-ad21-63598ab6f841" valueTypeId="2a0d0ae6-9060-4b50-b996-b51c154891a5"/>
       <rowType typeId="72e52da5-9c51-4e5d-a050-b76af6bab8cd" valueTypeId="30695fdb-3aa8-42c7-88a1-aec4223d5d7a"/>
     </producedTypes>
-    <name>ВКМ_Договоры</name>
+    <name>Договоры</name>
     <synonym>
       <key>ru</key>
       <value>Договоры</value>
     </synonym>
     <attributes uuid="ae940276-a12e-4208-951b-8151006a7efe">
-      <name>ВКМ_Договор</name>
+      <name>Договор</name>
       <synonym>
         <key>ru</key>
         <value>Договор</value>
@@ -50,7 +50,7 @@
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="2cc91675-15e5-45ac-a076-c3cc7186f9cb">
-      <name>ВКМ_Контрагент</name>
+      <name>Контрагент</name>
       <synonym>
         <key>ru</key>
         <value>Контрагент</value>
@@ -63,7 +63,7 @@
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="0d3e4993-06d6-4175-bf1d-987d3d26bac9">
-      <name>ВКМ_Реализация</name>
+      <name>Реализация</name>
       <synonym>
         <key>ru</key>
         <value>Реализация</value>
@@ -76,7 +76,7 @@
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="f18a5175-7e78-401f-b4ab-4e9ae3182589">
-      <name>ВКМ_Комментарий</name>
+      <name>Комментарий</name>
       <synonym>
         <key>ru</key>
         <value>Комментарий</value>
